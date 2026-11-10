@@ -87,7 +87,7 @@ public static class GitLargeFileStoragePublicationProbe
             string cataloguePath = Argument("-lfsCatalogue");
             var catalogue = BrickCatalogue.Parse(File.ReadAllText(cataloguePath));
             var available = BrickInventory.Merge(catalogue, PackageInfo.GetAllRegisteredPackages().Where(package => package.name != GitLfsBrick.PackageId)).Single(entry => entry.Id == GitLfsBrick.PackageId);
-            Require(available.PackageState == PACKAGE_STATE.AVAILABLE && !available.IsPlanned && BrickCatalogue.ValidSource(available.Catalogue), "God must admit the released Git catalogue entry as Available.");
+            Require(available.PackageState == PACKAGE_STATE.AVAILABLE && !available.IsPlanned && available.Catalogue.sourceKind == "git", "God must admit the released Git catalogue entry as Available after strict parsing.");
             string resolved = installed.git.hash;
             var result = new
             {
