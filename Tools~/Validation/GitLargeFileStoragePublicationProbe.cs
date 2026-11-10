@@ -82,6 +82,10 @@ public static class GitLargeFileStoragePublicationProbe
 
             await RenderSettings(settings, 760);
             await RenderSettings(settings, 560);
+            string[] validFolders = settings.AssetFolders;
+            settings.AssetFolders = new[] { "../outside" };
+            await RenderSettings(settings, 560, "invalid");
+            settings.AssetFolders = validFolders;
 
             // The candidate catalogue is data only. A separate post-publication pass may request actual remote metadata.
             string cataloguePath = Argument("-lfsCatalogue");
@@ -143,16 +147,19 @@ public static class GitLargeFileStoragePublicationProbe
     }
 
     /// <summary>Renders an owned native settings view using God's canonical theme without OS input injection.</summary>
-    private static async Task RenderSettings(GitLfsSettings settings, int width)
+    private static async Task RenderSettings(GitLfsSettings settings, int width, string state = "normal")
     {
         var window = ScriptableObject.CreateInstance<GitLargeFileStorageValidationWindow>();
         try
         {
             window.Settings = settings;
-            window.position = new Rect(40, 40, width, 1000);
             window.Show();
+            window.minSize = new Vector2(width, 1000);
+            window.maxSize = new Vector2(width, 1000);
+            window.position = new Rect(40, 40, width, 1000);
             for (int frame = 0; frame < 15; frame++) { window.Repaint(); await Task.Delay(50); }
-            window.Capture(Path.Combine(_evidence, "settings_" + width + ".png"));
+            Require(Math.Abs(window.position.width - width) < 1, "The captured native view must have the requested width.");
+            window.Capture(Path.Combine(_evidence, "settings_" + width + "_" + state + ".png"));
             Require(string.IsNullOrEmpty(window.DrawFailure), "Native Odin controls must draw successfully: " + window.DrawFailure);
         }
         finally { window.Close(); }
@@ -219,6 +226,7 @@ public sealed class GitLargeFileStorageValidationWindow : EditorWindow
         if (Settings == null) return;
         try
         {
+            EditorGUI.DrawRect(new Rect(Vector2.zero, position.size), ForgeEditorTheme.Background);
             if (_theme == null) _theme = new ForgeEditorTheme();
             if (_tree == null)
             {

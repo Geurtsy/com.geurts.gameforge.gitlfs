@@ -2,6 +2,7 @@
 using System;
 using Geurts.GameForge.God;
 using Sirenix.OdinInspector;
+using UnityEditor;
 using UnityEngine;
 
 namespace Geurts.GameForge.GitLfs.Editor
@@ -13,10 +14,10 @@ namespace Geurts.GameForge.GitLfs.Editor
         [FoldoutGroup("Configuration", Expanded = true), BoxGroup("Configuration/Values", ShowLabel = false), PropertySpace(8), Tooltip("While Unity is in Edit Mode, track new oversized files in the selected asset folders. Does not stage, commit, push or rewrite history.")]
         public bool AutomaticTracking = true;
 
-        [BoxGroup("Configuration/Values"), PropertySpace(8), MinValue(1), MaxValue(1048576), Tooltip("Track files at or above this size in MiB (1 MiB = 1,048,576 bytes). Default: 50 MiB.")]
+        [BoxGroup("Configuration/Values"), PropertySpace(8), LabelText("Size limit (MiB)"), MinValue(1), MaxValue(1048576), Tooltip("Track files at or above this size in MiB (1 MiB = 1,048,576 bytes). Default: 50 MiB.")]
         public int ThresholdMiB = 50;
 
-        [BoxGroup("Configuration/Values"), PropertySpace(8), MinValue(5), MaxValue(3600), Tooltip("Seconds between background scans; imports also request a scan. Scans run outside the Editor UI thread.")]
+        [BoxGroup("Configuration/Values"), PropertySpace(8), LabelText("Scan interval (seconds)"), MinValue(5), MaxValue(3600), Tooltip("Seconds between background scans; imports also request a scan. Scans run outside the Editor UI thread.")]
         public int ScanIntervalSeconds = 15;
 
         [BoxGroup("Configuration/Values"), PropertySpace(8), Tooltip("Project-relative asset folders, such as Assets or External. Ignored files, metadata, links and nested repositories are excluded.")]
@@ -24,19 +25,20 @@ namespace Geurts.GameForge.GitLfs.Editor
 
         [NonSerialized] internal GitLfsBrick Owner;
 
-        [ShowInInspector, ReadOnly, MultiLineProperty(4), PropertyOrder(-20), PropertySpace(8)]
+        [ShowInInspector, DisplayAsString(false), PropertyOrder(-20), PropertySpace(8)]
         [InfoBox("$ConfigurationError", InfoMessageType.Error, nameof(HasConfigurationError))]
+        [InfoBox("$ActionAvailability", InfoMessageType.Info, nameof(ActionsUnavailable))]
         public string Status => Owner?.Status ?? "Brick has not started.";
 
         /// <summary>Queues the same guarded service used by code extensions from the native Odin control.</summary>
-        [Button("Scan new oversized assets now"), BoxGroup("Configuration/Values"), PropertySpace(8)]
+        [Button("Scan new oversized assets now"), BoxGroup("Configuration/Values"), PropertySpace(8, 8), EnableIf(nameof(ActionsAvailable))]
         private void ScanNow() => Owner?.RequestScan();
 
         /// <summary>Configures repository-local LFS filters and hooks without force-replacing existing custom hooks.</summary>
-        [Button("Set up Git LFS in this repository"), BoxGroup("Configuration/Values"), PropertySpace(8)]
+        [Button("Set up Git LFS in this repository"), BoxGroup("Configuration/Values"), PropertySpace(8, 8), EnableIf(nameof(ActionsAvailable))]
         private void Setup() => Owner?.RequestSetup();
 
-        [ShowInInspector, ReadOnly, HideLabel, DisplayAsString(false)]
+        [ShowInInspector, HideLabel, DisplayAsString(false)]
         [FoldoutGroup("Help"), BoxGroup("Help/Instructions", ShowLabel = false), PropertySpace(8)]
         public string Help => "Automatic Git LFS tracks new oversized assets while Unity is open in Edit Mode.\n\n" +
             "Prerequisites: Git and Git LFS on Unity's PATH, enabled God and this module. If filters are missing, use Set up Git LFS and review its confirmation. Existing custom hooks require manual integration.\n\n" +
@@ -47,6 +49,11 @@ namespace Geurts.GameForge.GitLfs.Editor
 
         private string ConfigurationError => ValidateSettings();
         private bool HasConfigurationError => !string.IsNullOrEmpty(ConfigurationError);
+        private bool ActionsAvailable => Owner != null && Owner.Running && !EditorApplication.isPlayingOrWillChangePlaymode;
+        private bool ActionsUnavailable => !ActionsAvailable;
+        private string ActionAvailability => EditorApplication.isPlayingOrWillChangePlaymode
+            ? "Info: Return to Edit Mode to scan or set up Git LFS."
+            : "Info: Enable Automatic Git LFS in Game Forge God to use these actions. Settings and Help remain available.";
 
         /// <summary>Provides the same configuration admission result to God and the inline Odin status summary.</summary>
         /// <returns>An actionable invalid-value reason, or null when all settings are supported.</returns>
