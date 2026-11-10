@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": 21,
+  "failed": 0,
+  "unityVersion": "6000.6.3f1",
+  "packageVersion": "0.1.1",
+  "sourceKind": "Git",
+  "resolvedPackageHash": "62fb5c6c164737d5871d59b650ef11eca2f3d3c0",
+  "godVersion": "0.44.3",
+  "operationCount": 0,
+  "recipeCompiled": true,
+  "recipeExecuted": true,
+  "nativeOdinCallbackExecuted": true,
+  "catalogueSource": "C:/ggf-lfstools/candidate-catalogue.json",
+  "availableState": "AVAILABLE",
+  "graphics": "Direct3D12",
+  "pixelsPerPoint": 1.0,
+  "darkHostSkin": true,
+  "unverified": [
+    "Physical desktop interaction",
+    "Other display scales/skins",
+    "Remote LFS upload",
+    "Player and non-Windows behavior"
+  ]
+}

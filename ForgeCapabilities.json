@@ -77,8 +77,8 @@
   ],
   "operations": [],
   "validation": {
-    "unityVersion": "6000.6.3f1",
-    "scope": "Candidate source. Native source-bound evidence is required before publication.",
+    "unityVersion": "6000.6.8f1",
+    "scope": "Source-matched Git-installed native recipe/settings/capability checks at 6000.6.3f1 and 6000.6.8f1, 24 focused file/index cases, and complete default-diagnostic compiler qualification. See Documentation~/AIUsabilityValidation.json.",
     "unverified": [
       "Remote LFS upload and quota/account behavior",
       "Player and non-Windows behavior",
