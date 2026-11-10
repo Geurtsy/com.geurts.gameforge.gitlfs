@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="Geurts.GameForge.GitLfs.Editor" ignoreIfMissing="1">
+    <type fullname="Geurts.GameForge.GitLfs.Editor.GitLfsBrick" preserve="all" />
+  </assembly>
+</linker>

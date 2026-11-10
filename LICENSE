@@ -1,0 +1,62 @@
+GEURTS GAME FORGE LICENCE — DRAFT v1.0
+Status: DRAFT — NOT APPROVED FOR PUBLIC RELEASE
+Governing law: Western Australia, Australia
+
+IMPORTANT: This is a proposed commercial licence, not an OSI-approved open-source licence. The legal identity and authority of the Licensor, eligible expense accounting rules, termination rights and compliance with applicable laws must be confirmed before offering this licence to third parties.
+
+1. PARTIES AND ACCEPTANCE
+This agreement is between David Geurts (Licensor) and the individual or entity accepting it (Licensee). Acceptance requires an affirmative click-to-accept process that presents the full terms and records the accepted version and date. A person accepting for an entity represents authority to bind it. Merely viewing or downloading this draft does not constitute acceptance.
+
+2. PERMISSION
+Subject to compliance, Licensor grants Licensee a worldwide, non-exclusive, non-transferable right to access, use and modify Geurts Game Forge (Software) and to develop and distribute games incorporating it, including compiled components needed to run those games. Licensee owns its independently created games and assets, but not the underlying Software. Licensee may keep modifications to the Software private and is not required to disclose, publish, contribute, or assign those modifications to Licensor. Such modifications remain subject to the underlying Software rights and the same game-profit royalty obligation when used in commercial games. Voluntary contributions to Licensor require separately agreed contribution terms. Redistribution of the standalone Software or its source code, and sublicensing, are not permitted without written authorisation. Third-party components remain subject to their own licences.
+
+3. FEES
+There are no upfront or subscription fees. For each commercially released game using the Software, Licensee owes 1% of positive cumulative Net Game Profit, calculated separately per game. No positive cumulative profit means no royalty. The same rate applies to all Licensees.
+
+4. NET GAME PROFIT
+4.1 Per-game accounting. Each game (including its downloadable content and in-game purchases) has a separate royalty account. The royalty is 1% of positive cumulative Net Game Profit. Losses of unrelated games or businesses cannot offset that account.
+
+4.2 Revenue. Qualifying Game Revenue is amounts actually received by Licensee or its authorised distributors attributable to the game, including sales, downloadable content, in-game purchases and game-specific licensing receipts. Exclude refunds, chargebacks, and goods-and-services, value-added or sales taxes collected for governments. Distributor/platform commissions are deductible expenses only where revenue is recorded before those commissions; never count a commission twice. Non-cash consideration and bundled products require reasonable documented allocation to the game.
+
+4.3 Eligible costs. Deduct only reasonable, actually incurred, documented, arm's-length costs directly attributable to developing, releasing, operating or marketing the game: paid employee wages and employer on-costs for recorded game work; paid contractor invoices; game-specific art, audio, assets and software licences; storefront, payment and distribution fees; marketing spend; game-specific servers and hosting; testing, localisation, ratings, certification and refunds not already excluded from revenue. Shared costs must be allocated using a consistent documented basis reasonably reflecting the game's actual use. Costs incurred before release may be deducted if supported by records.
+
+4.4 Excluded costs. Do not deduct personal expenses, unrelated projects, general corporate overhead not reasonably allocable, distributions/dividends, income taxes, fines, penalties, interest on borrowing, unsupported estimates, unpaid founder or volunteer labour, or amounts reimbursed by another party. Owner or related-party compensation is deductible only to the extent actually paid for documented game work at commercially reasonable rates. Do not deduct the same cost twice or artificially shift costs or receipts to avoid royalties.
+
+4.5 Cumulative calculation. At each quarter end, calculate Cumulative Net Game Profit = cumulative qualifying revenue since the game's first commercial receipt minus cumulative eligible costs (including documented pre-release costs). Royalty Due To Date = 0.01 × max(0, Cumulative Net Game Profit). Current Quarter Royalty = max(0, Royalty Due To Date minus royalties previously paid for that game). Negative balances carry forward against later game revenue. No payment is owed while cumulative profit is non-positive. Previously paid royalties are not clawed back solely because subsequent costs create a loss; subsequent positive profit must first exceed the prior royalty-paid profit level before more royalties accrue.
+
+4.6 Records and corrections. Keep invoices, payroll/time allocation, sales statements and allocation methods supporting each calculation. Correct material errors in the next quarterly statement, with refunds or credits for demonstrable overpayments to be agreed in good faith. Licensee must not deliberately misclassify costs or divert revenue to evade payment.
+
+4.7 Illustrative example (AUD). A game receives $100,000 of qualifying revenue and incurs $80,000 of eligible costs. Cumulative Net Game Profit is $20,000; total royalty due is $200. If eligible costs equal or exceed revenue, royalty due is $0.
+
+5. REPORTING
+Once a game has commercial revenue, Licensee must provide quarterly statements and pay royalties due within 30 days after quarter end. Records supporting the calculations must be retained for five years or longer if required by law. Licensor may request reasonable supporting evidence no more than annually absent reasonable grounds to suspect material misstatement, and must protect confidential information. Payments are in Australian dollars using a documented consistent conversion method.
+
+6. OWNERSHIP AND UPDATES
+Licensor retains its intellectual property in the Software. Licensee retains its independently created intellectual property and any original contributions in private modifications, without acquiring ownership of the pre-existing Software. Updated licence terms do not retroactively alter rights granted under an accepted version. Use of a new version may require new acceptance.
+
+7. BREACH, CURE AND TERMINATION
+7.1 Notice and cure. If Licensee materially breaches this agreement, Licensor must give written notice identifying the breach and allow 30 calendar days from receipt to cure it, where reasonably capable of cure. During this period the licence remains in effect, including for existing game distribution, provided Licensee acts in good faith to remedy the breach.
+7.2 Termination. If a material breach remains uncured after that period, Licensor may terminate by further written notice. For deliberate unauthorised redistribution of standalone Software, or other serious infringement that cannot reasonably be cured, Licensor may seek urgent protective relief and may terminate immediately by written notice to the extent permitted by law.
+7.3 Consequences. On termination, Licensee must stop new development, updates and new distribution using Software, except as otherwise expressly authorised in writing. Licensee retains ownership of independently created game assets and code. Termination does not revoke end users' rights to continue running copies of games lawfully obtained before termination; this does not authorise Licensee to make new copies or distribute further Software components.
+7.4 Outstanding obligations. Royalties and reporting obligations accrued before termination survive, as do confidentiality, recordkeeping, dispute and intellectual property provisions to the extent necessary to enforce accrued rights.
+7.5 Reinstatement. If the breach is fully remedied, including payment of overdue sums, the parties may confirm reinstatement in writing. Reinstatement is not automatic after termination.
+7.6 Mandatory law. Nothing in this section limits rights or remedies that cannot legally be excluded.
+
+
+7A. THIRD-PARTY DEPENDENCIES
+7A.1 The Software may require separately obtained third-party applications, packages, plugins, libraries or services to function. Such dependencies are not licensed to Licensee under this agreement.
+7A.2 Unless expressly identified as redistributable and separately authorised, Licensor does not supply or redistribute third-party proprietary software with Geurts Game Forge. Licensee is responsible for obtaining, installing and licensing required dependencies directly from their respective rights holders.
+7A.3 The applicable third-party licence governs each dependency independently. Licensee must comply with those terms, including any separate fees, attribution, distribution and platform requirements. This agreement neither grants rights in third-party software nor overrides those terms.
+7A.4 The repository's THIRD_PARTY_DEPENDENCIES.md provides an informational dependency inventory and setup guidance. It is not a substitute for the current terms published by each third-party provider.
+7A.5 Integration code authored by Licensor remains subject to this agreement, but its distribution and use must also comply with any applicable third-party rights or restrictions.
+
+8. WARRANTY AND LIABILITY
+The Software is supplied without guarantees of uninterrupted operation, compatibility or commercial success, to the extent permitted by law. Nothing excludes rights or remedies that cannot lawfully be excluded, including applicable Australian Consumer Law rights. Any liability cap must be separately specified and legally reviewed.
+
+9. DISPUTES
+The parties will attempt good-faith written resolution for 30 days and may agree to mediation. Western Australian law governs, subject to mandatory applicable law and jurisdictional protections.
+
+10. FINALISATION REQUIRED
+Before publication, confirm: (a) verify copyright ownership and any contributor assignments; (b) precise expense rules, including founder labour and related parties; (c) payment/tax treatment; (d) confirm released-game distribution and customer rights after termination; (e) click-to-accept records; (f) liability allocation and consumer protections; and (g) compatibility with all third-party component licences.
+
+END OF DRAFT

@@ -1,0 +1,15 @@
+{
+  "name": "com.geurts.gameforge.gitlfs",
+  "version": "0.1.1",
+  "displayName": "Geurts Game Forge Automatic Git LFS",
+  "description": "Editor-only brick that automatically tracks new oversized assets with exact-file Git LFS rules. Requires Git LFS, Odin Inspector and Quantum Console installed separately.",
+  "unity": "6000.6",
+  "dependencies": {
+    "com.geurts.gameforge.god": "0.44.3"
+  },
+  "author": {
+    "name": "Geurts Game Forge",
+    "url": "https://github.com/Geurtsy"
+  },
+  "unityRelease": "3f1"
+}

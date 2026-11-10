@@ -1,0 +1,7 @@
+{
+  "name": "Geurts.GameForge.GitLfs.Editor.Tests",
+  "references": ["Geurts.GameForge.GitLfs.Editor", "Geurts.GameForge.God"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

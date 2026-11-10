@@ -1,0 +1,15 @@
+# Changelog
+
+## 0.1.1 — 2026-11-11
+
+- First standalone Git release, with current God settings admission and Developer command classifications.
+- Add local Help, collapsible Odin settings, source-bound capability/usage metadata and release validation.
+- Preserve the original tracking, index-preservation and cancellation behavior; installation is catalogue-managed Git.
+
+## 0.1.0 â€” 2026-11-11
+
+- Initial local development version of Geurts Game Forge Automatic Git LFS.
+- Automatically find untracked and staged-added oversized assets in configurable source folders during Edit Mode.
+- Add exact-file LFS rules, retain existing rules, respect Git ignores, and report assets requiring re-staging.
+- Integrate God's lifecycle and retained settings, Odin controls, and Quantum Console status/scan commands.
+- Offer explicit repository-local LFS setup without force-replacing hooks. No commits, pushes, history migration or automatic package updates.

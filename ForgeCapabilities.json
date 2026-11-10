@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "com.geurts.gameforge.gitlfs",
+  "packageVersion": "0.1.1",
+  "maturity": "preview",
+  "prerequisites": [
+    {
+      "id": "com.geurts.gameforge.god",
+      "kind": "package",
+      "minimumVersion": "0.44.3",
+      "required": true,
+      "detail": "God-owned lifecycle, strict settings store, theme and Developer command metadata."
+    },
+    {
+      "id": "odin_inspector",
+      "kind": "licensed_integration",
+      "minimumVersion": "",
+      "required": true,
+      "detail": "Import a licensed compatible Odin Inspector distribution separately."
+    },
+    {
+      "id": "quantum_console",
+      "kind": "licensed_integration",
+      "minimumVersion": "",
+      "required": true,
+      "detail": "Import licensed Quantum Console separately; a runtime console remains optional."
+    },
+    {
+      "id": "git",
+      "kind": "external_tool",
+      "minimumVersion": "",
+      "required": true,
+      "detail": "Git for Windows must be available non-interactively on Unity PATH."
+    },
+    {
+      "id": "git_lfs",
+      "kind": "external_tool",
+      "minimumVersion": "",
+      "required": true,
+      "detail": "Git LFS on PATH, with repository filters configured before tracking."
+    }
+  ],
+  "features": [
+    {
+      "id": "automatic_asset_tracking",
+      "description": "Track new oversized untracked or staged-added source assets using literal LFS attributes. Never stages, commits or rewrites history.",
+      "implemented": true,
+      "provider": "editor",
+      "maturity": "preview",
+      "operations": [],
+      "validation": [
+        "Real local Git/LFS pointer, ignore, staging-preservation and lifecycle checks; current release acceptance is in AIUsabilityValidation.json."
+      ]
+    },
+    {
+      "id": "repository_local_setup",
+      "description": "Explicit cancel-default local filter/hook setup, retaining conflicting custom hooks and global settings.",
+      "implemented": true,
+      "provider": "editor",
+      "maturity": "preview",
+      "operations": [],
+      "validation": [
+        "Custom hook and custom hook-path preservation, shared API/Editor confirmation boundary."
+      ]
+    },
+    {
+      "id": "retained_configuration",
+      "description": "God-owned settings and local Odin Help/status; invalid saved payloads remain unchanged.",
+      "implemented": true,
+      "provider": "editor",
+      "maturity": "preview",
+      "operations": [],
+      "validation": [
+        "Strict God settings admission, disable/enable persistence and native authoring observation."
+      ]
+    }
+  ],
+  "operations": [],
+  "validation": {
+    "unityVersion": "6000.6.3f1",
+    "scope": "Candidate source. Native source-bound evidence is required before publication.",
+    "unverified": [
+      "Remote LFS upload and quota/account behavior",
+      "Player and non-Windows behavior",
+      "Physical user interaction and unrecorded display skins/scales"
+    ]
+  }
+}

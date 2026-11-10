@@ -1,0 +1,9 @@
+{
+  "name": "Geurts.GameForge.GitLfs.Editor",
+  "rootNamespace": "Geurts.GameForge.GitLfs.Editor",
+  "references": ["Geurts.GameForge.God", "QFSW.QC"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true,
+  "overrideReferences": true,
+  "precompiledReferences": ["Sirenix.OdinInspector.Attributes.dll"]
+}
