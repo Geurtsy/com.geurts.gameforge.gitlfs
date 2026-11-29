@@ -18,7 +18,7 @@ namespace Geurts.GameForge.GitLfs.Editor
         public const string PackageId = "com.geurts.gameforge.gitlfs";
         public string Id => PackageId;
         public string DisplayName => "Geurts Game Forge Automatic Git LFS";
-        public string Version => "0.1.1";
+        public string Version => "0.1.2";
         public string[] Dependencies => new[] { BrickHost.GodId };
         public string Status { get; private set; } = "Waiting for God.";
         public bool Running => _context != null;

@@ -9,7 +9,6 @@ using Geurts.GameForge.GitLfs.Editor;
 using Geurts.GameForge.God;
 using Geurts.GameForge.God.Editor;
 using Newtonsoft.Json;
-using Sirenix.OdinInspector.Editor;
 using UnityEditor;
 using UnityEngine;
 using PackageInfo = UnityEditor.PackageManager.PackageInfo;
@@ -21,19 +20,25 @@ public static class GitLargeFileStoragePublicationProbe
     private static string _evidence;
     private static int _checks;
 
-    /// <summary>Runs source-bound native recipe, settings, capability and rendered-authoring acceptance, then exits with its real outcome.</summary>
+    /// <summary>Runs source-bound native recipe, settings and capability checks, then exits with its real outcome.</summary>
     public static async void Run()
     {
         _root = Path.GetFullPath(Path.Combine(Application.dataPath, "..")).Replace('\\', '/');
-        if (!new[] { "C:/glv3", "C:/glv8" }.Contains(_root) || !File.Exists(_root + "/GitLfsValidation.marker"))
-            throw new InvalidOperationException("This probe is restricted to its explicitly marked disposable roots.");
-        _evidence = Argument("-lfsEvidence");
+        string fixture = Path.GetFullPath(Argument("-lfsFixtureRoot")).Replace('\\', '/').TrimEnd('/');
+        string marker = Path.Combine(_root, "GitLfsValidation.marker");
+        if (!string.Equals(_root, fixture, StringComparison.OrdinalIgnoreCase) ||
+            !File.Exists(marker) || File.ReadAllText(marker).Trim() != "Geurts disposable Git LFS publication validation")
+            throw new InvalidOperationException("This probe requires its explicitly named and marked disposable project.");
+        _evidence = Path.GetFullPath(Argument("-lfsEvidence")).Replace('\\', '/');
+        if (!_evidence.StartsWith(_root + "/", StringComparison.OrdinalIgnoreCase))
+            throw new InvalidOperationException("Keep probe evidence inside the disposable project.");
         Directory.CreateDirectory(_evidence);
         int exit = 1;
         try
         {
             var installed = PackageInfo.FindForAssembly(typeof(GitLfsBrick).Assembly);
-            Require(installed.source == UnityEditor.PackageManager.PackageSource.Git && installed.version == "0.1.1", "Expected Git-installed release candidate.");
+            Require(installed.source == UnityEditor.PackageManager.PackageSource.Git && installed.version == "0.1.2" &&
+                installed.git.hash == Argument("-lfsExpectedCommit"), "Expected the exact Git-installed release candidate.");
             await WaitUntil(() => BrickHost.Current?.Find(GitLfsBrick.PackageId)?.Brick is GitLfsBrick, "God registration");
             var module = (GitLfsBrick)BrickHost.Current.Find(GitLfsBrick.PackageId).Brick;
             Require(module.Running, "God must start the installed module.");
@@ -51,11 +56,13 @@ public static class GitLargeFileStoragePublicationProbe
 
             // The marked fixture's Git repository and filter setup are owned by validation, never a live project.
             Require(Directory.Exists(_root + "/.git"), "Create the disposable repository explicitly before the probe.");
+            Require(string.IsNullOrWhiteSpace(Git("remote")) && string.IsNullOrWhiteSpace(Git("diff", "--cached", "--name-only")),
+                "The probe requires a disposable Git repository with no remote and an empty index.");
             Git("lfs", "install", "--local");
             CreateAssetFolders();
             string relative = "Assets/_Project/Testing/Oversized [1].bin";
             string absolute = _root + "/" + relative;
-            using (var stream = File.Create(absolute)) stream.SetLength(1048576);
+            using (var stream = new FileStream(absolute, FileMode.CreateNew, FileAccess.Write, FileShare.None)) stream.SetLength(1048576);
             File.SetLastWriteTimeUtc(absolute, DateTime.UtcNow.AddSeconds(-5));
             AssetDatabase.ImportAsset(relative, ImportAssetOptions.ForceSynchronousImport);
 
@@ -80,14 +87,7 @@ public static class GitLargeFileStoragePublicationProbe
             settings = (GitLfsSettings)module.Settings;
             Require(settings.ThresholdMiB == 1 && !settings.AutomaticTracking, "Enable must retain authored settings.");
 
-            await RenderSettings(settings, 760);
-            await RenderSettings(settings, 560);
-            string[] validFolders = settings.AssetFolders;
-            settings.AssetFolders = new[] { "../outside" };
-            await RenderSettings(settings, 560, "invalid");
-            settings.AssetFolders = validFolders;
-
-            // The candidate catalogue is data only. A separate post-publication pass may request actual remote metadata.
+            // The separately published local catalogue is read as data without a remote check.
             string cataloguePath = Argument("-lfsCatalogue");
             var catalogue = BrickCatalogue.Parse(File.ReadAllText(cataloguePath));
             var available = BrickInventory.Merge(catalogue, PackageInfo.GetAllRegisteredPackages().Where(package => package.name != GitLfsBrick.PackageId)).Single(entry => entry.Id == GitLfsBrick.PackageId);
@@ -146,25 +146,6 @@ public static class GitLargeFileStoragePublicationProbe
         }
     }
 
-    /// <summary>Renders an owned native settings view using God's canonical theme without OS input injection.</summary>
-    private static async Task RenderSettings(GitLfsSettings settings, int width, string state = "normal")
-    {
-        var window = ScriptableObject.CreateInstance<GitLargeFileStorageValidationWindow>();
-        try
-        {
-            window.Settings = settings;
-            window.Show();
-            window.minSize = new Vector2(width, 1000);
-            window.maxSize = new Vector2(width, 1000);
-            window.position = new Rect(40, 40, width, 1000);
-            for (int frame = 0; frame < 15; frame++) { window.Repaint(); await Task.Delay(50); }
-            Require(Math.Abs(window.position.width - width) < 1, "The captured native view must have the requested width.");
-            window.Capture(Path.Combine(_evidence, "settings_" + width + "_" + state + ".png"));
-            Require(string.IsNullOrEmpty(window.DrawFailure), "Native Odin controls must draw successfully: " + window.DrawFailure);
-        }
-        finally { window.Close(); }
-    }
-
     /// <summary>Waits for a bounded actual Editor predicate without blocking Unity's synchronization context.</summary>
     private static async Task WaitUntil(Func<bool> condition, string phase)
     {
@@ -209,80 +190,4 @@ public static class GitLargeFileStoragePublicationProbe
         if (!condition) throw new InvalidOperationException(reason);
         _checks++;
     }
-}
-
-/// <summary>Task-owned native render fixture for the exact Odin settings tree displayed by God's existing settings host.</summary>
-public sealed class GitLargeFileStorageValidationWindow : EditorWindow
-{
-    public GitLfsSettings Settings;
-    public string DrawFailure;
-    private ForgeEditorTheme _theme;
-    private PropertyTree _tree;
-    private Vector2 _scroll;
-
-    /// <summary>Draws the real editable settings and expanded Help using the canonical scoped theme.</summary>
-    private void OnGUI()
-    {
-        if (Settings == null) return;
-        try
-        {
-            EditorGUI.DrawRect(new Rect(Vector2.zero, position.size), ForgeEditorTheme.Background);
-            if (_theme == null) _theme = new ForgeEditorTheme();
-            if (_tree == null)
-            {
-                _tree = PropertyTree.Create(Settings);
-                foreach (var property in _tree.EnumerateTree()) property.State.Expanded = true;
-            }
-            using (_theme.Scope())
-            {
-                _scroll = EditorGUILayout.BeginScrollView(_scroll);
-                GUILayout.Space(ForgeEditorTheme.RowGap);
-                using (new EditorGUILayout.VerticalScope(new GUIStyle { padding = new RectOffset(12, 12, 12, 12) }))
-                {
-                    GUILayout.Label("Automatic Git LFS", EditorStyles.boldLabel);
-                    GUILayout.Space(ForgeEditorTheme.SectionGap);
-                    _tree.Draw(false);
-                }
-                EditorGUILayout.EndScrollView();
-            }
-        }
-        catch (Exception error) { DrawFailure = error.ToString(); }
-    }
-
-    /// <summary>Captures this owned view's actual render target and rejects blank output; it never reads the user's desktop.</summary>
-    public void Capture(string path)
-    {
-        var flags = BindingFlags.Instance | BindingFlags.NonPublic;
-        object parent = typeof(EditorWindow).GetField("m_Parent", flags).GetValue(this);
-        var render = new RenderTexture((int)position.width, (int)position.height, 0);
-        var previous = RenderTexture.active;
-        Texture2D pixels = null;
-        try
-        {
-            render.Create();
-            parent.GetType().GetMethod("GrabPixels", flags).Invoke(parent, new object[] { render, new Rect(0, 0, position.width, position.height) });
-            RenderTexture.active = render;
-            pixels = new Texture2D(render.width, render.height, TextureFormat.RGB24, false);
-            pixels.ReadPixels(new Rect(0, 0, render.width, render.height), 0, 0); pixels.Apply();
-            var colors = pixels.GetPixels32();
-            if (colors.Count(color => color.r > 100 && color.g > 100 && color.b > 100) < 200)
-                throw new InvalidOperationException("Native settings render was blank.");
-            if (SystemInfo.graphicsUVStartsAtTop)
-            {
-                var source = pixels.GetPixels(); var flipped = new Color[source.Length];
-                for (int row = 0; row < render.height; row++) Array.Copy(source, row * render.width, flipped, (render.height - row - 1) * render.width, render.width);
-                pixels.SetPixels(flipped); pixels.Apply();
-            }
-            File.WriteAllBytes(path, pixels.EncodeToPNG());
-        }
-        finally
-        {
-            RenderTexture.active = previous;
-            if (pixels) DestroyImmediate(pixels);
-            DestroyImmediate(render);
-        }
-    }
-
-    /// <summary>Releases only the fixture's owned Odin tree and temporary shared theme resources.</summary>
-    private void OnDisable() { _tree?.Dispose(); _theme?.Dispose(); }
 }

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "com.geurts.gameforge.gitlfs",
+  "packageVersion": "0.1.1",
+  "documentationAuthorityCommit": "b87cc14388414faea0a06b3cd193bd17bb7f6baf",
+  "sourceFingerprint": "c6e0d1e1769ee878b074e2f456428b724ea2d812715afac2c6afec33e160e9c5",
+  "sourceKind": "git",
+  "resolvedPackageHash": "62fb5c6c164737d5871d59b650ef11eca2f3d3c0",
+  "unityVersion": "6000.6.8f1",
+  "publicationReady": true,
+  "publicationStatus": "24 focused real-Git/LFS cases and 21 native recipe/settings/capability checks on each recorded Editor passed. Both complete 31-assembly default-diagnostic qualifications passed with zero diagnostics.",
+  "passed": 66,
+  "failed": 0,
+  "skipped": 0,
+  "examplesCompiled": true,
+  "integrationRecipes": [
+    {
+      "source": "Tools~/Examples/TrackingRecipe.cs",
+      "compiled": true,
+      "failed": 0,
+      "skipped": 0,
+      "passedTests": [
+        "GitLargeFileStoragePublicationProbe.Run"
+      ]
+    }
+  ],
+  "nativeEnvironments": [
+    {
+      "unityVersion": "6000.6.3f1",
+      "checks": 21,
+      "resolvedPackageHash": "62fb5c6c164737d5871d59b650ef11eca2f3d3c0",
+      "sourceKind": "Git",
+      "nativeReport": "Documentation~/Validation/Release011/minimum/native.json"
+    },
+    {
+      "unityVersion": "6000.6.8f1",
+      "checks": 21,
+      "resolvedPackageHash": "62fb5c6c164737d5871d59b650ef11eca2f3d3c0",
+      "sourceKind": "Git",
+      "nativeReport": "Documentation~/Validation/Release011/current/native.json"
+    }
+  ],
+  "compilerQualification": [
+    {
+      "unityVersion": "6000.6.3f1",
+      "assemblies": 31,
+      "diagnostics": 0,
+      "inputsUnchanged": true,
+      "report": "Documentation~/Validation/Release011/compiler-minimum/qualification.json"
+    },
+    {
+      "unityVersion": "6000.6.8f1",
+      "assemblies": 31,
+      "diagnostics": 0,
+      "inputsUnchanged": true,
+      "report": "Documentation~/Validation/Release011/compiler-current/qualification.json"
+    }
+  ],
+  "focusedTests": {
+    "passed": 24,
+    "failed": 0,
+    "skipped": 0,
+    "processExitCode": 0,
+    "results": "Documentation~/Validation/Release011/results.xml"
+  },
+  "visualReview": {
+    "status": "passed_for_recorded_scope",
+    "scope": "Owned native canonical-theme Odin settings render targets at 560 and 760 Editor points, expanded Help and invalid-folder feedback; dark skin and 1.0 pixels-per-point. No OS input injection.",
+    "images": [
+      {
+        "path": "Documentation~/Validation/Release011/current/settings_560_invalid.png",
+        "sha256": "095acefa4f27240404c617c516572026f6662f33d6450bc763aeab1492e044a8"
+      },
+      {
+        "path": "Documentation~/Validation/Release011/current/settings_560_normal.png",
+        "sha256": "3e9cc8d469236120a66dcd78c799b57c523c964e4ef7584e8006506094b3add2"
+      },
+      {
+        "path": "Documentation~/Validation/Release011/current/settings_760_normal.png",
+        "sha256": "436f4d4fe2e61ae51fadfe818ba6e4fc46e169408ececb841a901ef810c3bad4"
+      }
+    ]
+  },
+  "notRun": [
+    "Physical user interaction and setup-confirmation click",
+    "Other host skins and display scales",
+    "Remote LFS upload/quota/account behavior",
+    "Windows player and non-Windows behavior"
+  ]
+}
