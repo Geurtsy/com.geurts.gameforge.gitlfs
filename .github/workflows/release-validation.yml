@@ -1,0 +1,14 @@
+name: Release documentation and capabilities
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  release-contract:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify current guides, capabilities and Git-resolved Unity evidence
+        shell: pwsh
+        run: '& ./Tools~/Validate-Release.ps1 -RequireUnityEvidence'

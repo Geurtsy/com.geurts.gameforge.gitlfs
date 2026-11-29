@@ -1,20 +1,20 @@
 # Automatic Git LFS release validation
 
-Release 0.1.1. Maintainer-only evidence route. Use one current Commandments source revision and its required publication process. Do not install local folders or candidate code into a live consumer.
+Release 0.1.2. Maintainer-only evidence route. Use one current Commandments source revision and its required publication process. Do not install local folders or candidate code into a live consumer.
 
-Run `Tools~/Validate-Release.ps1 -RequireUnityEvidence` against the committed source after native validation. The gate binds package/dependency/capability/current-guide metadata and exact C# fingerprints to successful evidence. No generic operations are declared; discover the installed owner through God's supported interface and verify an empty set.
+Run `Tools~/Validate-Release.ps1 -RequireUnityEvidence` against the committed source after native validation. The gate binds package/dependency/capability/current-guide metadata and exact Unity Git resolution to successful tests and default compiler diagnostics. No generic operations are declared; discover the installed owner through God's supported interface and verify an empty set.
 
 Push a candidate branch to this private owning Git repository. Resolve that exact commit in disposable Windows Unity projects at 6000.6.3f1 and the selected newer Editor. Retain the effective default diagnostic policy, complete logs and zero-warning/error qualification for every compiled dependency. Test only affected correctness risks: actual LFS staging/pointer conversion, preservation, current God settings/lifecycle and background cancellation. The existing `Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests` suite covers these distinct file/index boundaries; the dependency change justifies reusing that focused suite.
 
-Copy the literal `Tools~/Examples/TrackingRecipe.cs` into the fixture's Editor assembly and invoke it against the existing God module. Exercise native Odin setup/configuration/scan callbacks and view the same settings tree through the canonical theme at normal and narrow widths. Capture owned native view render targets without OS input injection or foreground control. Record physical interaction, other skins/scales and remote-upload limits separately.
+Copy the literal `Tools~/Examples/TrackingRecipe.cs` and `Tools~/Validation/GitLargeFileStoragePublicationProbe.cs` into the disposable fixture's Editor assembly. Initialize a new local Git repository with no remote and put the exact line `Geurts disposable Git LFS publication validation` in `GitLfsValidation.marker` at its project root. Run `GitLargeFileStoragePublicationProbe.Run` with `-executeMethod`, `-lfsFixtureRoot <absolute root>`, `-lfsExpectedCommit <candidate commit>`, `-lfsEvidence <child folder of root>` and `-lfsCatalogue <published local catalogue JSON>`. The probe checks the real scan callback, documented recipe, local LFS pointer, preserved file, disabled-owner fence and restored configuration. The current evidence covers Windows Editor behavior, with physical interaction and remote LFS upload outside scope.
 
-Only publish after the source-bound evidence and required checks pass. Merge the exact candidate to remote main, verify remote contents, create an unused immutable version tag/release, then update the Commandments Catalogue to the exact source. Re-run its source publication gate with all released owner objects available and require **Validate Commandments** PR CI before merging that catalogue. Consumer installation remains manual.
+Only publish after the source-bound evidence and required checks pass. Merge the exact candidate to remote main, verify remote contents, create an unused immutable version tag/release, then update the Commandments Catalogue to the exact source. Re-run its source publication gate with all released owner objects available and require the Commandments validation workflow before merging that catalogue. Consumer installation remains manual.
 
 <!-- GEURTS-RELEASE-CONTEXT:BEGIN -->
 ```json
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.1",
+  "packageVersion": "0.1.2",
   "dependencies": {
     "com.geurts.gameforge.god": "0.44.3"
   }

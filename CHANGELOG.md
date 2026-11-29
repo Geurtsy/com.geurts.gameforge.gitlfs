@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Check exact Git resolution and functional/compiler evidence at the minimum and current tested Unity Editors.
+- Use a guarded, portable disposable probe for native settings, tracking and local LFS pointer validation.
+
 ## 0.1.1 — 2026-11-11
 
 - First standalone Git release, with current God settings admission and Developer command classifications.
