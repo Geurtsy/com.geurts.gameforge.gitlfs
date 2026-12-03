@@ -1,17 +1,17 @@
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.2",
+  "packageVersion": "0.1.3",
   "unityVersion": "6000.6.10f1",
-  "commandmentsVersion": "0.81.24",
-  "commandmentsCommit": "70b1701e364df0692d9633dfb73d86fef4fb46d6",
-  "testedSourceCommit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
+  "commandmentsVersion": "0.81.112",
+  "commandmentsCommit": "030c0c0b7f883f9bc2820d660ceb97ce455a87e0",
+  "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
   "testedPackageSources": [
     {
       "packageId": "com.geurts.gameforge.gitlfs",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "source": "git",
-      "commit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
-      "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045"
+      "commit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+      "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#e98d0cd88a82678594f1104424bfd29f0c31b21e"
     },
     {
       "packageId": "com.geurts.gameforge.god",
@@ -31,14 +31,14 @@
   "editorProfiles": [
     {
       "unityVersion": "6000.6.3f1",
-      "testedSourceCommit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
+      "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
       "testedPackageSources": [
         {
           "packageId": "com.geurts.gameforge.gitlfs",
-          "version": "0.1.2",
+          "version": "0.1.3",
           "source": "git",
-          "commit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
-          "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045"
+          "commit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+          "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#e98d0cd88a82678594f1104424bfd29f0c31b21e"
         },
         {
           "packageId": "com.geurts.gameforge.god",
@@ -75,309 +75,200 @@
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NestedUnityProjectWritesRepositoryRootRuleOnly",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NewFolderScopeIsConfigurable",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"../outside\")",
+        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\".git\")",
+        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"/Assets\")",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets/../External\")",
+        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets\\\\Art\")",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Library\")",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Packages\")",
-        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\".git\")",
-        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets\\\\Art\")",
-        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"/Assets\")",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RepeatScanKeepsAttributesBytesAndSkipsExistingLfsRules",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.StagedOrdinaryAssetIsReportedWithoutChangingItsSnapshot",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.TracksExactOversizedFileAndStagingCreatesRealLfsPointer"
       ],
+      "testResult": "Documentation~/Validation/Release013/minimum/results.xml",
       "nativeRecipeChecks": 17,
       "nativeRecipeExit": 0,
       "localLfsPointerVerified": true,
-      "nativeOdinCallbackExecuted": true,
-      "availableCatalogueState": "AVAILABLE",
+      "nativeRecipeReport": "Documentation~/Validation/Release013/minimum/native.json",
       "compiler": {
-        "unityVersion": "6000.6.3f1",
-        "profile": "Windows batch-mode Editor test fixture",
-        "scope": "Complete resolved native Unity Roslyn response closure for the isolated fixture. Replaced response outputs and references with replayed assemblies, retained native flags/analyzers, and treated all compiler warnings as errors with default diagnostics.",
         "diagnosticPolicyVersion": "native-default-diagnostics-v1",
-        "testedSourceCommit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
+        "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+        "unityVersion": "6000.6.3f1",
         "diagnostics": 0,
         "inputsUnchanged": true,
-        "verifiedInputCount": 1788,
-        "sourceCount": 1415,
+        "diagnosticPolicyCopiesUnchanged": true,
+        "qualifierVersion": "0.6.4",
+        "qualifierCommit": "0a6cbcff1c1640ff2f5946a4aa3e670611d50664",
+        "assemblyCount": 31,
         "assemblies": [
           {
-            "assembly": "UnityEngine.TestRunner",
-            "sourceCount": 148,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "UnityEngine.UI",
-            "sourceCount": 89,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-ruleset:\"F:/Projects/GFLFS3/Library/ImmutablePackage.ruleset\""
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "UnityEditor.TestRunner",
-            "sourceCount": 244,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "UnityEditor.UI",
-            "sourceCount": 42,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-ruleset:\"F:/Projects/GFLFS3/Library/ImmutablePackage.ruleset\""
-            ],
-            "diagnostics": 0
+            "assembly": "Assembly-CSharp-Editor",
+            "diagnostics": 0,
+            "sourceCount": 2
           },
           {
             "assembly": "Geurts.GameForge.Compatibility.Editor",
-            "sourceCount": 7,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Editor.Tools",
-            "sourceCount": 1,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.QGUI",
-            "sourceCount": 3,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem",
-            "sourceCount": 428,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InternalAPIEngineBridge.004",
-            "sourceCount": 3,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-ruleset:\"F:/Projects/GFLFS3/Library/ImmutablePackage.ruleset\""
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem.DocCodeSamples",
-            "sourceCount": 3,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem.ForUI",
-            "sourceCount": 2,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem.TestFramework",
-            "sourceCount": 7,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.TextMeshPro",
-            "sourceCount": 59,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-ruleset:\"F:/Projects/GFLFS3/Library/ImmutablePackage.ruleset\""
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC",
-            "sourceCount": 114,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem.ForUI.Editor",
-            "sourceCount": 2,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.TextMeshPro.Editor",
-            "sourceCount": 55,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-ruleset:\"F:/Projects/GFLFS3/Library/ImmutablePackage.ruleset\""
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "UnityEditor.UI.Analytics",
-            "sourceCount": 3,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-ruleset:\"F:/Projects/GFLFS3/Library/ImmutablePackage.ruleset\""
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Geurts.GameForge.God",
-            "sourceCount": 27,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Demo",
-            "sourceCount": 4,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Editor",
-            "sourceCount": 8,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Extras",
-            "sourceCount": 19,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Grammar",
-            "sourceCount": 15,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Parsers",
-            "sourceCount": 19,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.ScanRules",
-            "sourceCount": 2,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Serializers",
-            "sourceCount": 13,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Suggestors",
-            "sourceCount": 11,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.UI",
-            "sourceCount": 5,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
+            "diagnostics": 0,
+            "sourceCount": 7
           },
           {
             "assembly": "Geurts.GameForge.GitLfs.Editor",
-            "sourceCount": 5,
-            "ownerSources": [
-              "Editor/AssemblyInfo.cs",
-              "Editor/GitLfsBrick.cs",
-              "Editor/GitLfsService.cs",
-              "Editor/GitLfsSettings.cs",
-              "Editor/GitProcess.cs"
-            ],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Geurts.GameForge.God.Editor",
-            "sourceCount": 74,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Assembly-CSharp-Editor",
-            "sourceCount": 2,
-            "ownerSources": [
-              "Tools~/Validation/GitLargeFileStoragePublicationProbe.cs",
-              "Tools~/Examples/TrackingRecipe.cs"
-            ],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
+            "diagnostics": 0,
+            "sourceCount": 5
           },
           {
             "assembly": "Geurts.GameForge.GitLfs.Editor.Tests",
-            "sourceCount": 1,
-            "ownerSources": [
-              "Tests/Editor/GitLfsTests.cs"
-            ],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
+            "diagnostics": 0,
+            "sourceCount": 1
+          },
+          {
+            "assembly": "Geurts.GameForge.God",
+            "diagnostics": 0,
+            "sourceCount": 27
+          },
+          {
+            "assembly": "Geurts.GameForge.God.Editor",
+            "diagnostics": 0,
+            "sourceCount": 74
+          },
+          {
+            "assembly": "QFSW.QC",
+            "diagnostics": 0,
+            "sourceCount": 114
+          },
+          {
+            "assembly": "QFSW.QC.Demo",
+            "diagnostics": 0,
+            "sourceCount": 4
+          },
+          {
+            "assembly": "QFSW.QC.Editor",
+            "diagnostics": 0,
+            "sourceCount": 8
+          },
+          {
+            "assembly": "QFSW.QC.Editor.Tools",
+            "diagnostics": 0,
+            "sourceCount": 1
+          },
+          {
+            "assembly": "QFSW.QC.Extras",
+            "diagnostics": 0,
+            "sourceCount": 19
+          },
+          {
+            "assembly": "QFSW.QC.Grammar",
+            "diagnostics": 0,
+            "sourceCount": 15
+          },
+          {
+            "assembly": "QFSW.QC.Parsers",
+            "diagnostics": 0,
+            "sourceCount": 19
+          },
+          {
+            "assembly": "QFSW.QC.QGUI",
+            "diagnostics": 0,
+            "sourceCount": 3
+          },
+          {
+            "assembly": "QFSW.QC.ScanRules",
+            "diagnostics": 0,
+            "sourceCount": 2
+          },
+          {
+            "assembly": "QFSW.QC.Serializers",
+            "diagnostics": 0,
+            "sourceCount": 13
+          },
+          {
+            "assembly": "QFSW.QC.Suggestors",
+            "diagnostics": 0,
+            "sourceCount": 11
+          },
+          {
+            "assembly": "QFSW.QC.UI",
+            "diagnostics": 0,
+            "sourceCount": 5
+          },
+          {
+            "assembly": "Unity.InputSystem",
+            "diagnostics": 0,
+            "sourceCount": 428
+          },
+          {
+            "assembly": "Unity.InputSystem.DocCodeSamples",
+            "diagnostics": 0,
+            "sourceCount": 3
+          },
+          {
+            "assembly": "Unity.InputSystem.ForUI",
+            "diagnostics": 0,
+            "sourceCount": 2
+          },
+          {
+            "assembly": "Unity.InputSystem.ForUI.Editor",
+            "diagnostics": 0,
+            "sourceCount": 2
+          },
+          {
+            "assembly": "Unity.InputSystem.TestFramework",
+            "diagnostics": 0,
+            "sourceCount": 7
+          },
+          {
+            "assembly": "Unity.InternalAPIEngineBridge.004",
+            "diagnostics": 0,
+            "sourceCount": 3
+          },
+          {
+            "assembly": "Unity.TextMeshPro",
+            "diagnostics": 0,
+            "sourceCount": 59
+          },
+          {
+            "assembly": "Unity.TextMeshPro.Editor",
+            "diagnostics": 0,
+            "sourceCount": 55
+          },
+          {
+            "assembly": "UnityEditor.TestRunner",
+            "diagnostics": 0,
+            "sourceCount": 244
+          },
+          {
+            "assembly": "UnityEditor.UI",
+            "diagnostics": 0,
+            "sourceCount": 42
+          },
+          {
+            "assembly": "UnityEditor.UI.Analytics",
+            "diagnostics": 0,
+            "sourceCount": 3
+          },
+          {
+            "assembly": "UnityEngine.TestRunner",
+            "diagnostics": 0,
+            "sourceCount": 148
+          },
+          {
+            "assembly": "UnityEngine.UI",
+            "diagnostics": 0,
+            "sourceCount": 89
           }
         ]
       }
     },
     {
       "unityVersion": "6000.6.10f1",
-      "testedSourceCommit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
+      "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
       "testedPackageSources": [
         {
           "packageId": "com.geurts.gameforge.gitlfs",
-          "version": "0.1.2",
+          "version": "0.1.3",
           "source": "git",
-          "commit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
-          "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045"
+          "commit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+          "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#e98d0cd88a82678594f1104424bfd29f0c31b21e"
         },
         {
           "packageId": "com.geurts.gameforge.god",
@@ -395,10 +286,11 @@
         }
       ],
       "sourceKind": "git",
-      "passed": 24,
+      "passed": 25,
       "failed": 0,
       "skipped": 0,
       "passedTests": [
+        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsRepositoryProbe.ResolvesRootAndNestedProjectInOneProbe",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.ActiveWriterWaitsUntilNextScan",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancellationBeforeScanHasNoEffects",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancelsAnInFlightHelperPromptly",
@@ -414,278 +306,196 @@
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NestedUnityProjectWritesRepositoryRootRuleOnly",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NewFolderScopeIsConfigurable",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"../outside\")",
+        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\".git\")",
+        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"/Assets\")",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets/../External\")",
+        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets\\\\Art\")",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Library\")",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Packages\")",
-        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\".git\")",
-        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets\\\\Art\")",
-        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"/Assets\")",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RepeatScanKeepsAttributesBytesAndSkipsExistingLfsRules",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.StagedOrdinaryAssetIsReportedWithoutChangingItsSnapshot",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.TracksExactOversizedFileAndStagingCreatesRealLfsPointer"
       ],
+      "testResult": "Documentation~/Validation/Release013/current/results.xml",
       "nativeRecipeChecks": 17,
       "nativeRecipeExit": 0,
       "localLfsPointerVerified": true,
-      "nativeOdinCallbackExecuted": true,
-      "availableCatalogueState": "AVAILABLE",
+      "nativeRecipeReport": "Documentation~/Validation/Release013/current/native.json",
       "compiler": {
-        "unityVersion": "6000.6.10f1",
-        "profile": "Windows batch-mode Editor test fixture",
-        "scope": "Complete resolved native Unity Roslyn response closure for the isolated fixture. Replaced response outputs and references with replayed assemblies, retained native flags/analyzers, and treated all compiler warnings as errors with default diagnostics.",
         "diagnosticPolicyVersion": "native-default-diagnostics-v1",
-        "testedSourceCommit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
+        "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+        "unityVersion": "6000.6.10f1",
         "diagnostics": 0,
         "inputsUnchanged": true,
-        "verifiedInputCount": 1793,
-        "sourceCount": 1420,
+        "diagnosticPolicyCopiesUnchanged": true,
+        "qualifierVersion": "0.6.4",
+        "qualifierCommit": "0a6cbcff1c1640ff2f5946a4aa3e670611d50664",
+        "assemblyCount": 31,
         "assemblies": [
           {
-            "assembly": "UnityEngine.TestRunner",
-            "sourceCount": 148,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "UnityEngine.UI",
-            "sourceCount": 89,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "UnityEditor.TestRunner",
-            "sourceCount": 247,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "UnityEditor.UI",
-            "sourceCount": 42,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
+            "assembly": "Assembly-CSharp-Editor",
+            "diagnostics": 0,
+            "sourceCount": 2
           },
           {
             "assembly": "Geurts.GameForge.Compatibility.Editor",
-            "sourceCount": 7,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Editor.Tools",
-            "sourceCount": 1,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.QGUI",
-            "sourceCount": 3,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem",
-            "sourceCount": 428,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InternalAPIEngineBridge.004",
-            "sourceCount": 3,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem.DocCodeSamples",
-            "sourceCount": 3,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem.ForUI",
-            "sourceCount": 2,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem.TestFramework",
-            "sourceCount": 7,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.TextMeshPro",
-            "sourceCount": 59,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC",
-            "sourceCount": 114,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.InputSystem.ForUI.Editor",
-            "sourceCount": 2,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Unity.TextMeshPro.Editor",
-            "sourceCount": 55,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "UnityEditor.UI.Analytics",
-            "sourceCount": 3,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Geurts.GameForge.God",
-            "sourceCount": 27,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Demo",
-            "sourceCount": 4,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Editor",
-            "sourceCount": 8,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Extras",
-            "sourceCount": 19,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Grammar",
-            "sourceCount": 15,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Parsers",
-            "sourceCount": 19,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.ScanRules",
-            "sourceCount": 2,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Serializers",
-            "sourceCount": 13,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.Suggestors",
-            "sourceCount": 11,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "QFSW.QC.UI",
-            "sourceCount": 5,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
+            "diagnostics": 0,
+            "sourceCount": 7
           },
           {
             "assembly": "Geurts.GameForge.GitLfs.Editor",
-            "sourceCount": 5,
-            "ownerSources": [
-              "Editor/AssemblyInfo.cs",
-              "Editor/GitLfsBrick.cs",
-              "Editor/GitLfsService.cs",
-              "Editor/GitLfsSettings.cs",
-              "Editor/GitProcess.cs"
-            ],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Geurts.GameForge.God.Editor",
-            "sourceCount": 76,
-            "ownerSources": [],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
-          },
-          {
-            "assembly": "Assembly-CSharp-Editor",
-            "sourceCount": 2,
-            "ownerSources": [
-              "Tools~/Validation/GitLargeFileStoragePublicationProbe.cs",
-              "Tools~/Examples/TrackingRecipe.cs"
-            ],
-            "nativeWarningOverridesOmitted": [],
-            "diagnostics": 0
+            "diagnostics": 0,
+            "sourceCount": 5
           },
           {
             "assembly": "Geurts.GameForge.GitLfs.Editor.Tests",
-            "sourceCount": 1,
-            "ownerSources": [
-              "Tests/Editor/GitLfsTests.cs"
-            ],
-            "nativeWarningOverridesOmitted": [
-              "-warn:0"
-            ],
-            "diagnostics": 0
+            "diagnostics": 0,
+            "sourceCount": 2
+          },
+          {
+            "assembly": "Geurts.GameForge.God",
+            "diagnostics": 0,
+            "sourceCount": 27
+          },
+          {
+            "assembly": "Geurts.GameForge.God.Editor",
+            "diagnostics": 0,
+            "sourceCount": 76
+          },
+          {
+            "assembly": "QFSW.QC",
+            "diagnostics": 0,
+            "sourceCount": 114
+          },
+          {
+            "assembly": "QFSW.QC.Demo",
+            "diagnostics": 0,
+            "sourceCount": 4
+          },
+          {
+            "assembly": "QFSW.QC.Editor",
+            "diagnostics": 0,
+            "sourceCount": 8
+          },
+          {
+            "assembly": "QFSW.QC.Editor.Tools",
+            "diagnostics": 0,
+            "sourceCount": 1
+          },
+          {
+            "assembly": "QFSW.QC.Extras",
+            "diagnostics": 0,
+            "sourceCount": 19
+          },
+          {
+            "assembly": "QFSW.QC.Grammar",
+            "diagnostics": 0,
+            "sourceCount": 15
+          },
+          {
+            "assembly": "QFSW.QC.Parsers",
+            "diagnostics": 0,
+            "sourceCount": 19
+          },
+          {
+            "assembly": "QFSW.QC.QGUI",
+            "diagnostics": 0,
+            "sourceCount": 3
+          },
+          {
+            "assembly": "QFSW.QC.ScanRules",
+            "diagnostics": 0,
+            "sourceCount": 2
+          },
+          {
+            "assembly": "QFSW.QC.Serializers",
+            "diagnostics": 0,
+            "sourceCount": 13
+          },
+          {
+            "assembly": "QFSW.QC.Suggestors",
+            "diagnostics": 0,
+            "sourceCount": 11
+          },
+          {
+            "assembly": "QFSW.QC.UI",
+            "diagnostics": 0,
+            "sourceCount": 5
+          },
+          {
+            "assembly": "Unity.InputSystem",
+            "diagnostics": 0,
+            "sourceCount": 428
+          },
+          {
+            "assembly": "Unity.InputSystem.DocCodeSamples",
+            "diagnostics": 0,
+            "sourceCount": 3
+          },
+          {
+            "assembly": "Unity.InputSystem.ForUI",
+            "diagnostics": 0,
+            "sourceCount": 2
+          },
+          {
+            "assembly": "Unity.InputSystem.ForUI.Editor",
+            "diagnostics": 0,
+            "sourceCount": 2
+          },
+          {
+            "assembly": "Unity.InputSystem.TestFramework",
+            "diagnostics": 0,
+            "sourceCount": 7
+          },
+          {
+            "assembly": "Unity.InternalAPIEngineBridge.004",
+            "diagnostics": 0,
+            "sourceCount": 3
+          },
+          {
+            "assembly": "Unity.TextMeshPro",
+            "diagnostics": 0,
+            "sourceCount": 59
+          },
+          {
+            "assembly": "Unity.TextMeshPro.Editor",
+            "diagnostics": 0,
+            "sourceCount": 55
+          },
+          {
+            "assembly": "UnityEditor.TestRunner",
+            "diagnostics": 0,
+            "sourceCount": 247
+          },
+          {
+            "assembly": "UnityEditor.UI",
+            "diagnostics": 0,
+            "sourceCount": 42
+          },
+          {
+            "assembly": "UnityEditor.UI.Analytics",
+            "diagnostics": 0,
+            "sourceCount": 3
+          },
+          {
+            "assembly": "UnityEngine.TestRunner",
+            "diagnostics": 0,
+            "sourceCount": 148
+          },
+          {
+            "assembly": "UnityEngine.UI",
+            "diagnostics": 0,
+            "sourceCount": 89
           }
         ]
       }
     }
   ],
-  "passed": 24,
   "failed": 0,
   "skipped": 0,
+  "passed": 25,
   "passedTests": [
+    "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsRepositoryProbe.ResolvesRootAndNestedProjectInOneProbe",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.ActiveWriterWaitsUntilNextScan",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancellationBeforeScanHasNoEffects",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancelsAnInFlightHelperPromptly",
@@ -701,12 +511,12 @@
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NestedUnityProjectWritesRepositoryRootRuleOnly",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NewFolderScopeIsConfigurable",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"../outside\")",
+    "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\".git\")",
+    "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"/Assets\")",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets/../External\")",
+    "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets\\\\Art\")",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Library\")",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Packages\")",
-    "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\".git\")",
-    "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"Assets\\\\Art\")",
-    "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(\"/Assets\")",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RepeatScanKeepsAttributesBytesAndSkipsExistingLfsRules",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.StagedOrdinaryAssetIsReportedWithoutChangingItsSnapshot",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.TracksExactOversizedFileAndStagingCreatesRealLfsPointer"
@@ -724,259 +534,212 @@
     }
   ],
   "compilerQualification": {
-    "unityVersion": "6000.6.10f1",
-    "profile": "Windows batch-mode Editor test fixture",
-    "scope": "Complete resolved native Unity Roslyn response closure for the isolated fixture. Replaced response outputs and references with replayed assemblies, retained native flags/analyzers, and treated all compiler warnings as errors with default diagnostics.",
     "diagnosticPolicyVersion": "native-default-diagnostics-v1",
-    "testedSourceCommit": "c00d3e4c9b9eaf133689c2b6ab94663a3cd6f045",
+    "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+    "unityVersion": "6000.6.10f1",
     "diagnostics": 0,
     "inputsUnchanged": true,
-    "verifiedInputCount": 1793,
-    "sourceCount": 1420,
+    "diagnosticPolicyCopiesUnchanged": true,
+    "qualifierVersion": "0.6.4",
+    "qualifierCommit": "0a6cbcff1c1640ff2f5946a4aa3e670611d50664",
+    "assemblyCount": 31,
     "assemblies": [
       {
-        "assembly": "UnityEngine.TestRunner",
-        "sourceCount": 148,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "UnityEngine.UI",
-        "sourceCount": 89,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "UnityEditor.TestRunner",
-        "sourceCount": 247,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "UnityEditor.UI",
-        "sourceCount": 42,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
+        "assembly": "Assembly-CSharp-Editor",
+        "diagnostics": 0,
+        "sourceCount": 2
       },
       {
         "assembly": "Geurts.GameForge.Compatibility.Editor",
-        "sourceCount": 7,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [
-          "-warn:0"
-        ],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.Editor.Tools",
-        "sourceCount": 1,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.QGUI",
-        "sourceCount": 3,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Unity.InputSystem",
-        "sourceCount": 428,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Unity.InternalAPIEngineBridge.004",
-        "sourceCount": 3,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Unity.InputSystem.DocCodeSamples",
-        "sourceCount": 3,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Unity.InputSystem.ForUI",
-        "sourceCount": 2,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Unity.InputSystem.TestFramework",
-        "sourceCount": 7,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Unity.TextMeshPro",
-        "sourceCount": 59,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC",
-        "sourceCount": 114,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Unity.InputSystem.ForUI.Editor",
-        "sourceCount": 2,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Unity.TextMeshPro.Editor",
-        "sourceCount": 55,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "UnityEditor.UI.Analytics",
-        "sourceCount": 3,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Geurts.GameForge.God",
-        "sourceCount": 27,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [
-          "-warn:0"
-        ],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.Demo",
-        "sourceCount": 4,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.Editor",
-        "sourceCount": 8,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.Extras",
-        "sourceCount": 19,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.Grammar",
-        "sourceCount": 15,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.Parsers",
-        "sourceCount": 19,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.ScanRules",
-        "sourceCount": 2,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.Serializers",
-        "sourceCount": 13,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.Suggestors",
-        "sourceCount": 11,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "QFSW.QC.UI",
-        "sourceCount": 5,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
+        "diagnostics": 0,
+        "sourceCount": 7
       },
       {
         "assembly": "Geurts.GameForge.GitLfs.Editor",
-        "sourceCount": 5,
-        "ownerSources": [
-          "Editor/AssemblyInfo.cs",
-          "Editor/GitLfsBrick.cs",
-          "Editor/GitLfsService.cs",
-          "Editor/GitLfsSettings.cs",
-          "Editor/GitProcess.cs"
-        ],
-        "nativeWarningOverridesOmitted": [
-          "-warn:0"
-        ],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Geurts.GameForge.God.Editor",
-        "sourceCount": 76,
-        "ownerSources": [],
-        "nativeWarningOverridesOmitted": [
-          "-warn:0"
-        ],
-        "diagnostics": 0
-      },
-      {
-        "assembly": "Assembly-CSharp-Editor",
-        "sourceCount": 2,
-        "ownerSources": [
-          "Tools~/Validation/GitLargeFileStoragePublicationProbe.cs",
-          "Tools~/Examples/TrackingRecipe.cs"
-        ],
-        "nativeWarningOverridesOmitted": [],
-        "diagnostics": 0
+        "diagnostics": 0,
+        "sourceCount": 5
       },
       {
         "assembly": "Geurts.GameForge.GitLfs.Editor.Tests",
-        "sourceCount": 1,
-        "ownerSources": [
-          "Tests/Editor/GitLfsTests.cs"
-        ],
-        "nativeWarningOverridesOmitted": [
-          "-warn:0"
-        ],
-        "diagnostics": 0
+        "diagnostics": 0,
+        "sourceCount": 2
+      },
+      {
+        "assembly": "Geurts.GameForge.God",
+        "diagnostics": 0,
+        "sourceCount": 27
+      },
+      {
+        "assembly": "Geurts.GameForge.God.Editor",
+        "diagnostics": 0,
+        "sourceCount": 76
+      },
+      {
+        "assembly": "QFSW.QC",
+        "diagnostics": 0,
+        "sourceCount": 114
+      },
+      {
+        "assembly": "QFSW.QC.Demo",
+        "diagnostics": 0,
+        "sourceCount": 4
+      },
+      {
+        "assembly": "QFSW.QC.Editor",
+        "diagnostics": 0,
+        "sourceCount": 8
+      },
+      {
+        "assembly": "QFSW.QC.Editor.Tools",
+        "diagnostics": 0,
+        "sourceCount": 1
+      },
+      {
+        "assembly": "QFSW.QC.Extras",
+        "diagnostics": 0,
+        "sourceCount": 19
+      },
+      {
+        "assembly": "QFSW.QC.Grammar",
+        "diagnostics": 0,
+        "sourceCount": 15
+      },
+      {
+        "assembly": "QFSW.QC.Parsers",
+        "diagnostics": 0,
+        "sourceCount": 19
+      },
+      {
+        "assembly": "QFSW.QC.QGUI",
+        "diagnostics": 0,
+        "sourceCount": 3
+      },
+      {
+        "assembly": "QFSW.QC.ScanRules",
+        "diagnostics": 0,
+        "sourceCount": 2
+      },
+      {
+        "assembly": "QFSW.QC.Serializers",
+        "diagnostics": 0,
+        "sourceCount": 13
+      },
+      {
+        "assembly": "QFSW.QC.Suggestors",
+        "diagnostics": 0,
+        "sourceCount": 11
+      },
+      {
+        "assembly": "QFSW.QC.UI",
+        "diagnostics": 0,
+        "sourceCount": 5
+      },
+      {
+        "assembly": "Unity.InputSystem",
+        "diagnostics": 0,
+        "sourceCount": 428
+      },
+      {
+        "assembly": "Unity.InputSystem.DocCodeSamples",
+        "diagnostics": 0,
+        "sourceCount": 3
+      },
+      {
+        "assembly": "Unity.InputSystem.ForUI",
+        "diagnostics": 0,
+        "sourceCount": 2
+      },
+      {
+        "assembly": "Unity.InputSystem.ForUI.Editor",
+        "diagnostics": 0,
+        "sourceCount": 2
+      },
+      {
+        "assembly": "Unity.InputSystem.TestFramework",
+        "diagnostics": 0,
+        "sourceCount": 7
+      },
+      {
+        "assembly": "Unity.InternalAPIEngineBridge.004",
+        "diagnostics": 0,
+        "sourceCount": 3
+      },
+      {
+        "assembly": "Unity.TextMeshPro",
+        "diagnostics": 0,
+        "sourceCount": 59
+      },
+      {
+        "assembly": "Unity.TextMeshPro.Editor",
+        "diagnostics": 0,
+        "sourceCount": 55
+      },
+      {
+        "assembly": "UnityEditor.TestRunner",
+        "diagnostics": 0,
+        "sourceCount": 247
+      },
+      {
+        "assembly": "UnityEditor.UI",
+        "diagnostics": 0,
+        "sourceCount": 42
+      },
+      {
+        "assembly": "UnityEditor.UI.Analytics",
+        "diagnostics": 0,
+        "sourceCount": 3
+      },
+      {
+        "assembly": "UnityEngine.TestRunner",
+        "diagnostics": 0,
+        "sourceCount": 148
+      },
+      {
+        "assembly": "UnityEngine.UI",
+        "diagnostics": 0,
+        "sourceCount": 89
       }
     ]
   },
-  "scope": "Two isolated Windows Editors with real local Git LFS. Each profile resolves the exact owner source through Unity Package Manager and tests owned rules, the real settings callback, pointer staging in the local index and retained working data. The native probe uses its own repository with no remote.",
-  "unverified": [
-    "Remote upload and quota/account behavior, non-Windows behavior, physical interaction and visual layout."
-  ],
-  "publicationReady": true
+  "publicationReady": true,
+  "repositoryProbe": {
+    "baselineCommit": "c346c39c82a9a372e26c6af253dd23784d3596fb",
+    "unityVersion": "6000.6.10f1",
+    "fixtureSource": "Tools~/Validation/GitLfsRepositoryProbe.cs",
+    "releasedProcessCount": 3,
+    "candidateProcessCount": 1,
+    "releasedMedianMilliseconds": 233.4279,
+    "candidateMedianMilliseconds": 78.4541,
+    "samples": [
+      {
+        "releasedMilliseconds": 300.72,
+        "candidateMilliseconds": 78.4541
+      },
+      {
+        "releasedMilliseconds": 244.3545,
+        "candidateMilliseconds": 80.69
+      },
+      {
+        "releasedMilliseconds": 224.2275,
+        "candidateMilliseconds": 73.3029
+      },
+      {
+        "releasedMilliseconds": 233.4279,
+        "candidateMilliseconds": 83.212
+      },
+      {
+        "releasedMilliseconds": 239.6343,
+        "candidateMilliseconds": 80.5072
+      },
+      {
+        "releasedMilliseconds": 206.97,
+        "candidateMilliseconds": 67.9823
+      },
+      {
+        "releasedMilliseconds": 203.1031,
+        "candidateMilliseconds": 69.6533
+      }
+    ],
+    "scope": "Repository admission only. Both paths use the real hidden Git runner and equivalent path checks. The fixture verifies root and non-ASCII nested project resolution."
+  }
 }
