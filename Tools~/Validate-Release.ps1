@@ -146,7 +146,7 @@ if ($RequireUnityEvidence) {
     $compiler = $evidence.compilerQualification
     Require ($compiler.diagnosticPolicyVersion -ceq 'native-default-diagnostics-v1' -and
         $compiler.unityVersion -ceq $evidence.unityVersion -and $compiler.testedSourceCommit -ceq $commit -and
-        $compiler.diagnostics -eq 0 -and $compiler.inputsUnchanged) 'Default compiler diagnostics are missing or do not match the tested source.'
+        $compiler.diagnostics -eq 0 -and $compiler.inputsUnchanged -and $compiler.diagnosticPolicyCopiesUnchanged) 'Default compiler diagnostics are missing or do not match the tested source.'
     Require (@($compiler.assemblies | Where-Object { $_.diagnostics -ne 0 -or $_.sourceCount -lt 1 }).Count -eq 0) 'A resolved Unity assembly has invalid compiler results.'
     foreach ($assembly in @('Geurts.GameForge.GitLfs.Editor', 'Geurts.GameForge.GitLfs.Editor.Tests')) {
         Require (@($compiler.assemblies | Where-Object { $_.assembly -ceq $assembly }).Count -eq 1) "Missing compiler assembly result: $assembly"
@@ -160,10 +160,20 @@ if ($RequireUnityEvidence) {
         Require ($result.testedSourceCommit -ceq $commit -and $result.sourceKind -ceq 'git' -and
             $result.passed -gt 0 -and $result.failed -eq 0 -and $result.skipped -eq 0 -and
             $result.nativeRecipeChecks -gt 0 -and $result.nativeRecipeExit -eq 0 -and $result.localLfsPointerVerified) "Missing executed Git LFS recipe or tests: $version"
+        $testResult = [xml][IO.File]::ReadAllText((Resolve-Owned $result.testResult))
+        $run = $testResult.DocumentElement
+        Require ($run.Name -ceq 'test-run' -and $run.GetAttribute('result') -ceq 'Passed' -and
+            [int]$run.GetAttribute('passed') -eq $result.passed -and [int]$run.GetAttribute('failed') -eq 0 -and
+            [int]$run.GetAttribute('skipped') -eq 0 -and [int]$run.GetAttribute('inconclusive') -eq 0) "Invalid recorded NUnit results: $version"
+        $native = [IO.File]::ReadAllText((Resolve-Owned $result.nativeRecipeReport)) | ConvertFrom-Json
+        Require ($native.passed -eq $true -and $native.checks -eq $result.nativeRecipeChecks -and $native.failed -eq 0 -and
+            $native.unityVersion -ceq $version -and $native.packageVersion -ceq $package.version -and
+            $native.sourceKind -ceq 'Git' -and $native.resolvedPackageHash -ceq $commit -and
+            $native.localLfsPointerVerified -eq $true -and $native.recipeCompiled -and $native.recipeExecuted) "Invalid recorded native recipe: $version"
         $profileCompiler = $result.compiler
         Require ($profileCompiler.diagnosticPolicyVersion -ceq 'native-default-diagnostics-v1' -and
             $profileCompiler.unityVersion -ceq $version -and $profileCompiler.testedSourceCommit -ceq $commit -and
-            $profileCompiler.diagnostics -eq 0 -and $profileCompiler.inputsUnchanged -and
+            $profileCompiler.diagnostics -eq 0 -and $profileCompiler.inputsUnchanged -and $profileCompiler.diagnosticPolicyCopiesUnchanged -and
             @($profileCompiler.assemblies | Where-Object { $_.assembly -ceq 'Geurts.GameForge.GitLfs.Editor' -and $_.diagnostics -eq 0 }).Count -eq 1) "Missing default compiler qualification: $version"
     }
 }

@@ -120,14 +120,16 @@ namespace Geurts.GameForge.GitLfs.Editor
         private string Repository()
         {
             SafePath(_project, "Assets");
-            string root = GitProcess.Run(_project, _cancellation, "rev-parse", "--show-toplevel").RequireSuccess().TrimEnd('\r', '\n');
-            root = Normalize(root).TrimEnd(Path.DirectorySeparatorChar);
-            // Git resolves Windows short-name aliases (e.g. DAVID_~1) to their long spelling.
-            // Obtain the project prefix from the same working directory instead of comparing aliases as strings.
-            string prefix = GitProcess.Run(_project, _cancellation, "rev-parse", "--show-prefix").RequireSuccess().TrimEnd('\r', '\n', '/');
-            _project = SafePath(root, prefix);
-            if (GitProcess.Run(root, _cancellation, "rev-parse", "--is-inside-work-tree").RequireSuccess().Trim() != "true")
+            string[] repository = GitProcess.Run(_project, _cancellation,
+                "rev-parse", "--show-toplevel", "--show-prefix", "--is-inside-work-tree")
+                .RequireSuccess().TrimEnd('\r', '\n').Split('\n');
+            if (repository.Length != 3 || repository[2] != "true")
                 throw new IOException("A non-bare Git working tree is required.");
+
+            string root = Normalize(repository[0].TrimEnd('\r')).TrimEnd(Path.DirectorySeparatorChar);
+            // Git resolves Windows short-name aliases (e.g. DAVID_~1) to their long spelling.
+            // An empty prefix identifies the repository root itself.
+            _project = SafePath(root, repository[1].TrimEnd('\r', '/'));
             return root;
         }
 

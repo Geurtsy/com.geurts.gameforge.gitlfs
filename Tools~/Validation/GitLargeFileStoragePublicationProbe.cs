@@ -37,7 +37,7 @@ public static class GitLargeFileStoragePublicationProbe
         try
         {
             var installed = PackageInfo.FindForAssembly(typeof(GitLfsBrick).Assembly);
-            Require(installed.source == UnityEditor.PackageManager.PackageSource.Git && installed.version == "0.1.2" &&
+            Require(installed.source == UnityEditor.PackageManager.PackageSource.Git && installed.version == "0.1.3" &&
                 installed.git.hash == Argument("-lfsExpectedCommit"), "Expected the exact Git-installed release candidate.");
             await WaitUntil(() => BrickHost.Current?.Find(GitLfsBrick.PackageId)?.Brick is GitLfsBrick, "God registration");
             var module = (GitLfsBrick)BrickHost.Current.Find(GitLfsBrick.PackageId).Brick;
@@ -99,11 +99,9 @@ public static class GitLargeFileStoragePublicationProbe
                 packageVersion = installed.version, sourceKind = installed.source.ToString(), resolvedPackageHash = resolved,
                 godVersion = PackageInfo.FindForAssembly(typeof(BrickHost).Assembly).version,
                 operationCount = ForgeOperations.Discover(GitLfsBrick.PackageId).Count,
-                recipeCompiled = true, recipeExecuted = true, nativeOdinCallbackExecuted = true,
+                recipeCompiled = true, recipeExecuted = true, nativeOdinCallbackExecuted = true, localLfsPointerVerified = true,
                 catalogueSource = cataloguePath, availableState = available.PackageState.ToString(),
-                graphics = SystemInfo.graphicsDeviceType.ToString(), pixelsPerPoint = EditorGUIUtility.pixelsPerPoint,
-                darkHostSkin = EditorGUIUtility.isProSkin,
-                unverified = new[] { "Physical desktop interaction", "Other display scales/skins", "Remote LFS upload", "Player and non-Windows behavior" }
+                unverified = new[] { "Remote LFS upload", "Player and non-Windows behavior" }
             };
             File.WriteAllText(Path.Combine(_evidence, "native.json"), JsonConvert.SerializeObject(result, Formatting.Indented));
             exit = 0;

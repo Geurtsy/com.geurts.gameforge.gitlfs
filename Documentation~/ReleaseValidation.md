@@ -1,10 +1,10 @@
 # Automatic Git LFS release validation
 
-Release 0.1.2. Maintainer-only evidence route. Use one current Commandments source revision and its required publication process. Do not install local folders or candidate code into a live consumer.
+Release 0.1.3. Maintainer-only evidence route. Use one current Commandments source revision and its required publication process. Do not install local folders or candidate code into a live consumer.
 
 Run `Tools~/Validate-Release.ps1 -RequireUnityEvidence` against the committed source after native validation. The gate binds package/dependency/capability/current-guide metadata and exact Unity Git resolution to successful tests and default compiler diagnostics. No generic operations are declared; discover the installed owner through God's supported interface and verify an empty set.
 
-Push a candidate branch to this private owning Git repository. Resolve that exact commit in disposable Windows Unity projects at 6000.6.3f1 and the selected newer Editor. Retain the effective default diagnostic policy, complete logs and zero-warning/error qualification for every compiled dependency. Test only affected correctness risks: actual LFS staging/pointer conversion, preservation, current God settings/lifecycle and background cancellation. The existing `Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests` suite covers these distinct file/index boundaries; the dependency change justifies reusing that focused suite.
+Push a candidate branch to this private owning Git repository. Resolve that exact commit in disposable Windows Unity projects at 6000.6.3f1 and the selected newer Editor. Retain the effective default diagnostic policy, complete logs and zero-warning/error qualification for every compiled dependency. Replay source-bearing compiler responses with a released Compatibility 0.6.4 or newer SDK using `Tools~/qualify_compilers.py --project <fixture> --unity-editor <Unity.exe> --destination <private report directory>`. Use its recorded default-diagnostic result and input observations. Test only affected correctness risks: actual LFS staging/pointer conversion, preservation, current God settings/lifecycle and background cancellation. The existing `Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests` suite covers these distinct file/index boundaries; the dependency change justifies reusing that focused suite.
 
 Copy the literal `Tools~/Examples/TrackingRecipe.cs` and `Tools~/Validation/GitLargeFileStoragePublicationProbe.cs` into the disposable fixture's Editor assembly. Initialize a new local Git repository with no remote and put the exact line `Geurts disposable Git LFS publication validation` in `GitLfsValidation.marker` at its project root. Run `GitLargeFileStoragePublicationProbe.Run` with `-executeMethod`, `-lfsFixtureRoot <absolute root>`, `-lfsExpectedCommit <candidate commit>`, `-lfsEvidence <child folder of root>` and `-lfsCatalogue <published local catalogue JSON>`. The probe checks the real scan callback, documented recipe, local LFS pointer, preserved file, disabled-owner fence and restored configuration. The current evidence covers Windows Editor behavior, with physical interaction and remote LFS upload outside scope.
 
@@ -14,7 +14,7 @@ Only publish after the source-bound evidence and required checks pass. Merge the
 ```json
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.2",
+  "packageVersion": "0.1.3",
   "dependencies": {
     "com.geurts.gameforge.god": "0.44.3"
   }
