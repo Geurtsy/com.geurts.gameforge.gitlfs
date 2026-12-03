@@ -1,6 +1,6 @@
 # Automatic Git LFS AI usage
 
-Release 0.1.2. Package `com.geurts.gameforge.gitlfs`, owning source [com.geurts.gameforge.gitlfs](https://github.com/Geurtsy/com.geurts.gameforge.gitlfs). Availability and the immutable current install pin come only from the Commandments Catalogue. A declaration is not installed readiness.
+Release 0.1.3. Package `com.geurts.gameforge.gitlfs`, owning source [com.geurts.gameforge.gitlfs](https://github.com/Geurtsy/com.geurts.gameforge.gitlfs). Availability and the immutable current install pin come only from the Commandments Catalogue. A declaration is not installed readiness.
 
 | Task | Minimum reading |
 |---|---|
@@ -55,7 +55,7 @@ public static class GitLargeFileStorageRecipe
 ```json
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.2",
+  "packageVersion": "0.1.3",
   "dependencies": {
     "com.geurts.gameforge.god": "0.44.3"
   }
