@@ -1,17 +1,17 @@
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.3",
+  "packageVersion": "0.1.4",
   "unityVersion": "6000.6.10f1",
-  "commandmentsVersion": "0.81.112",
-  "commandmentsCommit": "030c0c0b7f883f9bc2820d660ceb97ce455a87e0",
-  "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+  "commandmentsVersion": "0.81.165",
+  "commandmentsCommit": "0723e85ed47a4c4658358d4aeb1e029f15f23ec2",
+  "testedSourceCommit": "ec90e5f5632c03027272109703de9206a5be2205",
   "testedPackageSources": [
     {
       "packageId": "com.geurts.gameforge.gitlfs",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "source": "git",
-      "commit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
-      "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#e98d0cd88a82678594f1104424bfd29f0c31b21e"
+      "commit": "ec90e5f5632c03027272109703de9206a5be2205",
+      "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#ec90e5f5632c03027272109703de9206a5be2205"
     },
     {
       "packageId": "com.geurts.gameforge.god",
@@ -31,14 +31,14 @@
   "editorProfiles": [
     {
       "unityVersion": "6000.6.3f1",
-      "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+      "testedSourceCommit": "ec90e5f5632c03027272109703de9206a5be2205",
       "testedPackageSources": [
         {
           "packageId": "com.geurts.gameforge.gitlfs",
-          "version": "0.1.3",
+          "version": "0.1.4",
           "source": "git",
-          "commit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
-          "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#e98d0cd88a82678594f1104424bfd29f0c31b21e"
+          "commit": "ec90e5f5632c03027272109703de9206a5be2205",
+          "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#ec90e5f5632c03027272109703de9206a5be2205"
         },
         {
           "packageId": "com.geurts.gameforge.god",
@@ -85,20 +85,20 @@
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.StagedOrdinaryAssetIsReportedWithoutChangingItsSnapshot",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.TracksExactOversizedFileAndStagingCreatesRealLfsPointer"
       ],
-      "testResult": "Documentation~/Validation/Release013/minimum/results.xml",
-      "nativeRecipeChecks": 17,
+      "testResult": "Documentation~/Validation/Release014/minimum/results.xml",
+      "nativeRecipeChecks": 18,
       "nativeRecipeExit": 0,
       "localLfsPointerVerified": true,
-      "nativeRecipeReport": "Documentation~/Validation/Release013/minimum/native.json",
+      "nativeRecipeReport": "Documentation~/Validation/Release014/minimum/native.json",
       "compiler": {
         "diagnosticPolicyVersion": "native-default-diagnostics-v1",
-        "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+        "testedSourceCommit": "ec90e5f5632c03027272109703de9206a5be2205",
         "unityVersion": "6000.6.3f1",
         "diagnostics": 0,
         "inputsUnchanged": true,
         "diagnosticPolicyCopiesUnchanged": true,
-        "qualifierVersion": "0.6.4",
-        "qualifierCommit": "0a6cbcff1c1640ff2f5946a4aa3e670611d50664",
+        "qualifierVersion": "0.6.6",
+        "qualifierCommit": "131fa849f3e670d3be4af294632be193534df047",
         "assemblyCount": 31,
         "assemblies": [
           {
@@ -261,14 +261,14 @@
     },
     {
       "unityVersion": "6000.6.10f1",
-      "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+      "testedSourceCommit": "ec90e5f5632c03027272109703de9206a5be2205",
       "testedPackageSources": [
         {
           "packageId": "com.geurts.gameforge.gitlfs",
-          "version": "0.1.3",
+          "version": "0.1.4",
           "source": "git",
-          "commit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
-          "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#e98d0cd88a82678594f1104424bfd29f0c31b21e"
+          "commit": "ec90e5f5632c03027272109703de9206a5be2205",
+          "gitUrl": "https://github.com/Geurtsy/com.geurts.gameforge.gitlfs.git#ec90e5f5632c03027272109703de9206a5be2205"
         },
         {
           "packageId": "com.geurts.gameforge.god",
@@ -286,11 +286,10 @@
         }
       ],
       "sourceKind": "git",
-      "passed": 25,
+      "passed": 24,
       "failed": 0,
       "skipped": 0,
       "passedTests": [
-        "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsRepositoryProbe.ResolvesRootAndNestedProjectInOneProbe",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.ActiveWriterWaitsUntilNextScan",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancellationBeforeScanHasNoEffects",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancelsAnInFlightHelperPromptly",
@@ -316,20 +315,20 @@
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.StagedOrdinaryAssetIsReportedWithoutChangingItsSnapshot",
         "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.TracksExactOversizedFileAndStagingCreatesRealLfsPointer"
       ],
-      "testResult": "Documentation~/Validation/Release013/current/results.xml",
-      "nativeRecipeChecks": 17,
+      "testResult": "Documentation~/Validation/Release014/current/results.xml",
+      "nativeRecipeChecks": 18,
       "nativeRecipeExit": 0,
       "localLfsPointerVerified": true,
-      "nativeRecipeReport": "Documentation~/Validation/Release013/current/native.json",
+      "nativeRecipeReport": "Documentation~/Validation/Release014/current/native.json",
       "compiler": {
         "diagnosticPolicyVersion": "native-default-diagnostics-v1",
-        "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+        "testedSourceCommit": "ec90e5f5632c03027272109703de9206a5be2205",
         "unityVersion": "6000.6.10f1",
         "diagnostics": 0,
         "inputsUnchanged": true,
         "diagnosticPolicyCopiesUnchanged": true,
-        "qualifierVersion": "0.6.4",
-        "qualifierCommit": "0a6cbcff1c1640ff2f5946a4aa3e670611d50664",
+        "qualifierVersion": "0.6.6",
+        "qualifierCommit": "131fa849f3e670d3be4af294632be193534df047",
         "assemblyCount": 31,
         "assemblies": [
           {
@@ -350,7 +349,7 @@
           {
             "assembly": "Geurts.GameForge.GitLfs.Editor.Tests",
             "diagnostics": 0,
-            "sourceCount": 2
+            "sourceCount": 1
           },
           {
             "assembly": "Geurts.GameForge.God",
@@ -493,9 +492,8 @@
   ],
   "failed": 0,
   "skipped": 0,
-  "passed": 25,
+  "passed": 24,
   "passedTests": [
-    "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsRepositoryProbe.ResolvesRootAndNestedProjectInOneProbe",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.ActiveWriterWaitsUntilNextScan",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancellationBeforeScanHasNoEffects",
     "Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancelsAnInFlightHelperPromptly",
@@ -535,13 +533,13 @@
   ],
   "compilerQualification": {
     "diagnosticPolicyVersion": "native-default-diagnostics-v1",
-    "testedSourceCommit": "e98d0cd88a82678594f1104424bfd29f0c31b21e",
+    "testedSourceCommit": "ec90e5f5632c03027272109703de9206a5be2205",
     "unityVersion": "6000.6.10f1",
     "diagnostics": 0,
     "inputsUnchanged": true,
     "diagnosticPolicyCopiesUnchanged": true,
-    "qualifierVersion": "0.6.4",
-    "qualifierCommit": "0a6cbcff1c1640ff2f5946a4aa3e670611d50664",
+    "qualifierVersion": "0.6.6",
+    "qualifierCommit": "131fa849f3e670d3be4af294632be193534df047",
     "assemblyCount": 31,
     "assemblies": [
       {
@@ -562,7 +560,7 @@
       {
         "assembly": "Geurts.GameForge.GitLfs.Editor.Tests",
         "diagnostics": 0,
-        "sourceCount": 2
+        "sourceCount": 1
       },
       {
         "assembly": "Geurts.GameForge.God",
@@ -702,44 +700,7 @@
     ]
   },
   "publicationReady": true,
-  "repositoryProbe": {
-    "baselineCommit": "c346c39c82a9a372e26c6af253dd23784d3596fb",
-    "unityVersion": "6000.6.10f1",
-    "fixtureSource": "Tools~/Validation/GitLfsRepositoryProbe.cs",
-    "releasedProcessCount": 3,
-    "candidateProcessCount": 1,
-    "releasedMedianMilliseconds": 233.4279,
-    "candidateMedianMilliseconds": 78.4541,
-    "samples": [
-      {
-        "releasedMilliseconds": 300.72,
-        "candidateMilliseconds": 78.4541
-      },
-      {
-        "releasedMilliseconds": 244.3545,
-        "candidateMilliseconds": 80.69
-      },
-      {
-        "releasedMilliseconds": 224.2275,
-        "candidateMilliseconds": 73.3029
-      },
-      {
-        "releasedMilliseconds": 233.4279,
-        "candidateMilliseconds": 83.212
-      },
-      {
-        "releasedMilliseconds": 239.6343,
-        "candidateMilliseconds": 80.5072
-      },
-      {
-        "releasedMilliseconds": 206.97,
-        "candidateMilliseconds": 67.9823
-      },
-      {
-        "releasedMilliseconds": 203.1031,
-        "candidateMilliseconds": 69.6533
-      }
-    ],
-    "scope": "Repository admission only. Both paths use the real hidden Git runner and equivalent path checks. The fixture verifies root and non-ASCII nested project resolution."
-  }
+  "documentationAuthorityCommit": "0723e85ed47a4c4658358d4aeb1e029f15f23ec2",
+  "previousValidation": "Documentation~/History/AIUsabilityValidation-0.1.3.json",
+  "scope": "Exact Git candidates in both disposable Editors, including native local LFS staging and strict compiler closure."
 }

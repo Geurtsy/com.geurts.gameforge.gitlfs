@@ -78,7 +78,7 @@
   "operations": [],
   "validation": {
     "unityVersion": "6000.6.10f1",
-    "scope": "Git-resolved Editor tests and native receipt on Unity 6000.6.3f1 and 6000.6.10f1, including real LFS staging, retained settings, one-call repository admission and default compiler diagnostics.",
+    "scope": "Exact Git candidates in Unity 6000.6.3f1 and 6000.6.10f1, real local LFS staging, retained settings and default compiler diagnostics.",
     "unverified": [
       "Remote LFS upload and quota/account behavior",
       "Player and non-Windows behavior",
