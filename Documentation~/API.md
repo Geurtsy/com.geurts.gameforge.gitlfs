@@ -1,6 +1,6 @@
 # Automatic Git LFS API and settings repair
 
-Release 0.1.3. Namespace `Geurts.GameForge.GitLfs.Editor`, assembly `Geurts.GameForge.GitLfs.Editor`. Keep this assembly out of player code. Exact public names retain their existing acronym spelling; the package identity is a fixed UPM contract.
+Release 0.1.4. Namespace `Geurts.GameForge.GitLfs.Editor`, assembly `Geurts.GameForge.GitLfs.Editor`. Keep this assembly out of player code. Exact public names retain their existing acronym spelling; the package identity is a fixed UPM contract.
 
 ## Supported entry points
 
@@ -24,7 +24,7 @@ Already committed ordinary files remain ordinary Git; use a separately reviewed 
 ```json
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.3",
+  "packageVersion": "0.1.4",
   "dependencies": {
     "com.geurts.gameforge.god": "0.44.3"
   }

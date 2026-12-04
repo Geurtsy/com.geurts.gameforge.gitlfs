@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- Verify committed Unity metadata in the existing Windows release job.
+
 ## 0.1.3
 
 - Resolve the Git working-tree root and project prefix with one subprocess per scan or explicit setup.

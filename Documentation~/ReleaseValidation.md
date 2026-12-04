@@ -1,6 +1,6 @@
 # Automatic Git LFS release validation
 
-Release 0.1.3. Maintainer-only evidence route. Use one current Commandments source revision and its required publication process. Do not install local folders or candidate code into a live consumer.
+Release 0.1.4. Maintainer-only evidence route. Use one current Commandments source revision and its required publication process. Do not install local folders or candidate code into a live consumer.
 
 Run `Tools~/Validate-Release.ps1 -RequireUnityEvidence` against the committed source after native validation. The gate binds package/dependency/capability/current-guide metadata and exact Unity Git resolution to successful tests and default compiler diagnostics. No generic operations are declared; discover the installed owner through God's supported interface and verify an empty set.
 
@@ -20,7 +20,7 @@ Only publish after the source-bound evidence and required checks pass. Merge the
 ```json
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.3",
+  "packageVersion": "0.1.4",
   "dependencies": {
     "com.geurts.gameforge.god": "0.44.3"
   }
