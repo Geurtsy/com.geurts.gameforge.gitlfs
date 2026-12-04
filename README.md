@@ -1,6 +1,6 @@
 # Geurts Game Forge Automatic Git LFS
 
-Release 0.1.3. Editor-only oversized-asset tracking for Git repositories. Use it to add literal LFS rules for new untracked or staged-added source assets while Unity is open in Edit Mode. It never stages, commits, pushes, migrates committed files or updates packages.
+Release 0.1.4. Editor-only oversized-asset tracking for Git repositories. Use it to add literal LFS rules for new untracked or staged-added source assets while Unity is open in Edit Mode. It never stages, commits, pushes, migrates committed files or updates packages.
 
 Read the [AI usage task table](Documentation~/AIUsability.md) for supported setup, normal use and verification; read [API and settings repair](Documentation~/API.md) only for those tasks. Maintainers use the separate [release gate](Documentation~/ReleaseValidation.md).
 
@@ -14,7 +14,7 @@ Default configuration: automatic tracking on, threshold 50 MiB inclusive, `Asset
 ```json
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.3",
+  "packageVersion": "0.1.4",
   "dependencies": {
     "com.geurts.gameforge.god": "0.44.3"
   }

@@ -1,6 +1,6 @@
 # Automatic Git LFS release validation
 
-Release 0.1.3. Maintainer-only evidence route. Use one current Commandments source revision and its required publication process. Do not install local folders or candidate code into a live consumer.
+Release 0.1.4. Maintainer-only evidence route. Use one current Commandments source revision and its required publication process. Do not install local folders or candidate code into a live consumer.
 
 Run `Tools~/Validate-Release.ps1 -RequireUnityEvidence` against the committed source after native validation. The gate binds package/dependency/capability/current-guide metadata and exact Unity Git resolution to successful tests and default compiler diagnostics. No generic operations are declared; discover the installed owner through God's supported interface and verify an empty set.
 
@@ -10,9 +10,11 @@ Copy the literal `Tools~/Examples/TrackingRecipe.cs` and `Tools~/Validation/GitL
 
 Run the shared package metadata gate from the selected Commandments source with `Tools/ValidateGeurtsBrickSources.ps1 -MetadataRepository <owner checkout> -MetadataRef <exact candidate commit>`. Retain the result for the committed release candidate.
 
-For the repository timing on Unity 6000.6.10f1, copy `Tools~/Validation/GitLfsRepositoryProbe.cs` into a disposable Editor test folder with an assembly reference to `Geurts.GameForge.GitLfs.Editor.Tests`. Run it alongside `GitLfsTests` and retain the seven paired measurements.
+Unity 6000.6.3f1 passed 24 Edit Mode tests and 18 native recipe checks. Unity 6000.6.10f1 passed 24 Edit Mode tests and 18 native recipe checks. Default compiler diagnostics were zero across 31 and 31 assemblies respectively. [Current acceptance](AIUsabilityValidation.json).
 
-Unity 6000.6.3f1 passed 24 Edit Mode tests and 17 native recipe checks. Unity 6000.6.10f1 passed 25 Edit Mode tests and 17 native recipe checks. Default compiler diagnostics were zero across 31 and 31 assemblies respectively. The repository probe reduced three subprocesses to one. Over seven matched samples on Unity 6000.6.10f1, median repository-admission time fell from 233.43 ms to 78.45 ms. [Current acceptance](AIUsabilityValidation.json).
+### Historical repository timing in 0.1.3
+
+Unity 6000.6.3f1 passed 24 Edit Mode tests and 17 native recipe checks. Unity 6000.6.10f1 passed 25 Edit Mode tests and 17 native recipe checks. Default compiler diagnostics were zero across 31 and 31 assemblies respectively. The repository probe reduced three subprocesses to one. Over seven matched samples on Unity 6000.6.10f1, median repository-admission time fell from 233.43 ms to 78.45 ms. [0.1.3 acceptance](History/AIUsabilityValidation-0.1.3.json).
 
 Only publish after the source-bound evidence and required checks pass. Merge the exact candidate to remote main, verify remote contents, create an unused immutable version tag/release, then update the Commandments Catalogue to the exact source. Re-run its source publication gate with all released owner objects available and require the Commandments validation workflow before merging that catalogue. Consumer installation remains manual.
 
@@ -20,7 +22,7 @@ Only publish after the source-bound evidence and required checks pass. Merge the
 ```json
 {
   "packageId": "com.geurts.gameforge.gitlfs",
-  "packageVersion": "0.1.3",
+  "packageVersion": "0.1.4",
   "dependencies": {
     "com.geurts.gameforge.god": "0.44.3"
   }

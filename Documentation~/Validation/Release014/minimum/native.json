@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": 18,
+  "failed": 0,
+  "unityVersion": "6000.6.3f1",
+  "packageVersion": "0.1.4",
+  "sourceKind": "Git",
+  "resolvedPackageHash": "ec90e5f5632c03027272109703de9206a5be2205",
+  "godVersion": "0.44.3",
+  "operationCount": 0,
+  "recipeCompiled": true,
+  "recipeExecuted": true,
+  "nativeOdinCallbackExecuted": true,
+  "localLfsPointerVerified": true,
+  "catalogueSource": "F:\\Projects\\GLF14M\\GeurtsGameForgeCommandments\\GeurtsTechniques\\GeurtsBrickCatalogue.json",
+  "availableState": "AVAILABLE",
+  "unverified": [
+    "Remote LFS upload",
+    "Player and non-Windows behavior"
+  ]
+}

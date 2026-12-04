@@ -37,11 +37,12 @@ public static class GitLargeFileStoragePublicationProbe
         try
         {
             var installed = PackageInfo.FindForAssembly(typeof(GitLfsBrick).Assembly);
-            Require(installed.source == UnityEditor.PackageManager.PackageSource.Git && installed.version == "0.1.3" &&
+            Require(installed.source == UnityEditor.PackageManager.PackageSource.Git && installed.name == GitLfsBrick.PackageId &&
                 installed.git.hash == Argument("-lfsExpectedCommit"), "Expected the exact Git-installed release candidate.");
             await WaitUntil(() => BrickHost.Current?.Find(GitLfsBrick.PackageId)?.Brick is GitLfsBrick, "God registration");
             var module = (GitLfsBrick)BrickHost.Current.Find(GitLfsBrick.PackageId).Brick;
             Require(module.Running, "God must start the installed module.");
+            Require(module.Version == installed.version, "The registered brick version must match the Git manifest.");
             Require(ForgeOperations.Discover(GitLfsBrick.PackageId).Count == 0, "The actual generic operation set must match the empty declaration.");
 
             // Configure through the same retained object drawn by the native Odin panel.

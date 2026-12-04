@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="24" result="Passed" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.1122125">
+  <test-suite type="TestSuite" id="1000" name="GFT610" fullname="GFT610" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.112213" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1027" name="Geurts.GameForge.GitLfs.Editor.Tests.dll" fullname="F:/Projects/GLF14C/Library/ScriptAssemblies/Geurts.GameForge.GitLfs.Editor.Tests.dll" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.092819" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="127164" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1028" name="Geurts" fullname="Geurts" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.091755" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1029" name="GameForge" fullname="Geurts.GameForge" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.091035" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1030" name="GitLfs" fullname="Geurts.GameForge.GitLfs" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.090476" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1031" name="Editor" fullname="Geurts.GameForge.GitLfs.Editor" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.089932" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestSuite" id="1032" name="Tests" fullname="Geurts.GameForge.GitLfs.Editor.Tests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.089300" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-suite type="TestFixture" id="1001" name="GitLfsTests" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:14:48Z" duration="68.087480" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1010" name="ActiveWriterWaitsUntilNextScan" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.ActiveWriterWaitsUntilNextScan" methodname="ActiveWriterWaitsUntilNextScan" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="668471511" result="Passed" start-time="2026-12-04 01:13:40Z" end-time="2026-12-04 01:13:46Z" duration="5.717334" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1012" name="CancellationBeforeScanHasNoEffects" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancellationBeforeScanHasNoEffects" methodname="CancellationBeforeScanHasNoEffects" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="533110497" result="Passed" start-time="2026-12-04 01:13:46Z" end-time="2026-12-04 01:13:47Z" duration="1.647698" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1013" name="CancelsAnInFlightHelperPromptly" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CancelsAnInFlightHelperPromptly" methodname="CancelsAnInFlightHelperPromptly" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1469928227" result="Passed" start-time="2026-12-04 01:13:47Z" end-time="2026-12-04 01:13:51Z" duration="3.926832" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1006" name="CommittedOrdinaryFilesAreNotMigrated" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CommittedOrdinaryFilesAreNotMigrated" methodname="CommittedOrdinaryFilesAreNotMigrated" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1305259634" result="Passed" start-time="2026-12-04 01:13:51Z" end-time="2026-12-04 01:13:55Z" duration="4.059444" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1015" name="CustomHooksPathIsNotWrittenBySetup" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CustomHooksPathIsNotWrittenBySetup" methodname="CustomHooksPathIsNotWrittenBySetup" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="317350155" result="Passed" start-time="2026-12-04 01:13:55Z" end-time="2026-12-04 01:13:57Z" duration="1.709819" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1014" name="CustomPrePushHookIsRetainedOnSetupFailure" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.CustomPrePushHookIsRetainedOnSetupFailure" methodname="CustomPrePushHookIsRetainedOnSetupFailure" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1757983510" result="Passed" start-time="2026-12-04 01:13:57Z" end-time="2026-12-04 01:14:00Z" duration="2.569652" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1026" name="DisableAndEnableRetainSettingsAndReleaseWork" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.DisableAndEnableRetainSettingsAndReleaseWork" methodname="DisableAndEnableRetainSettingsAndReleaseWork" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1419117591" result="Passed" start-time="2026-12-04 01:14:00Z" end-time="2026-12-04 01:14:01Z" duration="1.534618" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1009" name="FreshFileWaitsBeforeAutomaticTracking" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.FreshFileWaitsBeforeAutomaticTracking" methodname="FreshFileWaitsBeforeAutomaticTracking" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1721392497" result="Passed" start-time="2026-12-04 01:14:01Z" end-time="2026-12-04 01:14:06Z" duration="4.447552" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1004" name="IgnoresSmallIgnoredMetadataAndOutOfScopeFiles" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.IgnoresSmallIgnoredMetadataAndOutOfScopeFiles" methodname="IgnoresSmallIgnoredMetadataAndOutOfScopeFiles" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="956890240" result="Passed" start-time="2026-12-04 01:14:06Z" end-time="2026-12-04 01:14:08Z" duration="2.278934" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1011" name="MissingFiltersFailWithoutCreatingAttributes" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.MissingFiltersFailWithoutCreatingAttributes" methodname="MissingFiltersFailWithoutCreatingAttributes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="365874" result="Passed" start-time="2026-12-04 01:14:08Z" end-time="2026-12-04 01:14:10Z" duration="2.073939" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1017" name="NestedAttributeOverrideReportsFailureAndKeepsUserRule" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NestedAttributeOverrideReportsFailureAndKeepsUserRule" methodname="NestedAttributeOverrideReportsFailureAndKeepsUserRule" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="293943426" result="Passed" start-time="2026-12-04 01:14:10Z" end-time="2026-12-04 01:14:13Z" duration="3.406946" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1016" name="NestedRepositoryIsExcluded" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NestedRepositoryIsExcluded" methodname="NestedRepositoryIsExcluded" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="748302974" result="Passed" start-time="2026-12-04 01:14:13Z" end-time="2026-12-04 01:14:16Z" duration="2.333765" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1007" name="NestedUnityProjectWritesRepositoryRootRuleOnly" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NestedUnityProjectWritesRepositoryRootRuleOnly" methodname="NestedUnityProjectWritesRepositoryRootRuleOnly" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="423937719" result="Passed" start-time="2026-12-04 01:14:16Z" end-time="2026-12-04 01:14:19Z" duration="3.538149" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1008" name="NewFolderScopeIsConfigurable" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.NewFolderScopeIsConfigurable" methodname="NewFolderScopeIsConfigurable" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="877959676" result="Passed" start-time="2026-12-04 01:14:19Z" end-time="2026-12-04 01:14:23Z" duration="3.800610" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-suite type="ParameterizedMethod" id="1025" name="RejectsUnsafeAssetScopes" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-04 01:14:23Z" end-time="2026-12-04 01:14:34Z" duration="11.045246" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+                    <properties />
+                    <test-case id="1018" name="RejectsUnsafeAssetScopes(&quot;../outside&quot;)" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(&quot;../outside&quot;)" methodname="RejectsUnsafeAssetScopes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1674166388" result="Passed" start-time="2026-12-04 01:14:23Z" end-time="2026-12-04 01:14:25Z" duration="1.652830" asserts="0">
+                      <properties>
+                        <property name="retryIteration" value="0" />
+                        <property name="repeatIteration" value="0" />
+                      </properties>
+                    </test-case>
+                    <test-case id="1019" name="RejectsUnsafeAssetScopes(&quot;Assets/../External&quot;)" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(&quot;Assets/../External&quot;)" methodname="RejectsUnsafeAssetScopes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1291925760" result="Passed" start-time="2026-12-04 01:14:25Z" end-time="2026-12-04 01:14:26Z" duration="1.593482" asserts="0">
+                      <properties>
+                        <property name="retryIteration" value="0" />
+                        <property name="repeatIteration" value="0" />
+                      </properties>
+                    </test-case>
+                    <test-case id="1020" name="RejectsUnsafeAssetScopes(&quot;Library&quot;)" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(&quot;Library&quot;)" methodname="RejectsUnsafeAssetScopes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="735448168" result="Passed" start-time="2026-12-04 01:14:26Z" end-time="2026-12-04 01:14:28Z" duration="1.531355" asserts="0">
+                      <properties>
+                        <property name="retryIteration" value="0" />
+                        <property name="repeatIteration" value="0" />
+                      </properties>
+                    </test-case>
+                    <test-case id="1021" name="RejectsUnsafeAssetScopes(&quot;Packages&quot;)" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(&quot;Packages&quot;)" methodname="RejectsUnsafeAssetScopes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1400723071" result="Passed" start-time="2026-12-04 01:14:28Z" end-time="2026-12-04 01:14:29Z" duration="1.497776" asserts="0">
+                      <properties>
+                        <property name="retryIteration" value="0" />
+                        <property name="repeatIteration" value="0" />
+                      </properties>
+                    </test-case>
+                    <test-case id="1022" name="RejectsUnsafeAssetScopes(&quot;.git&quot;)" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(&quot;.git&quot;)" methodname="RejectsUnsafeAssetScopes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1369342439" result="Passed" start-time="2026-12-04 01:14:29Z" end-time="2026-12-04 01:14:31Z" duration="1.543510" asserts="0">
+                      <properties>
+                        <property name="retryIteration" value="0" />
+                        <property name="repeatIteration" value="0" />
+                      </properties>
+                    </test-case>
+                    <test-case id="1023" name="RejectsUnsafeAssetScopes(&quot;Assets\\Art&quot;)" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(&quot;Assets\\Art&quot;)" methodname="RejectsUnsafeAssetScopes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="424528199" result="Passed" start-time="2026-12-04 01:14:31Z" end-time="2026-12-04 01:14:32Z" duration="1.534666" asserts="0">
+                      <properties>
+                        <property name="retryIteration" value="0" />
+                        <property name="repeatIteration" value="0" />
+                      </properties>
+                    </test-case>
+                    <test-case id="1024" name="RejectsUnsafeAssetScopes(&quot;/Assets&quot;)" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RejectsUnsafeAssetScopes(&quot;/Assets&quot;)" methodname="RejectsUnsafeAssetScopes" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="652737708" result="Passed" start-time="2026-12-04 01:14:32Z" end-time="2026-12-04 01:14:34Z" duration="1.664298" asserts="0">
+                      <properties>
+                        <property name="retryIteration" value="0" />
+                        <property name="repeatIteration" value="0" />
+                      </properties>
+                    </test-case>
+                  </test-suite>
+                  <test-case id="1003" name="RepeatScanKeepsAttributesBytesAndSkipsExistingLfsRules" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.RepeatScanKeepsAttributesBytesAndSkipsExistingLfsRules" methodname="RepeatScanKeepsAttributesBytesAndSkipsExistingLfsRules" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="2552259" result="Passed" start-time="2026-12-04 01:14:34Z" end-time="2026-12-04 01:14:38Z" duration="4.107336" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1005" name="StagedOrdinaryAssetIsReportedWithoutChangingItsSnapshot" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.StagedOrdinaryAssetIsReportedWithoutChangingItsSnapshot" methodname="StagedOrdinaryAssetIsReportedWithoutChangingItsSnapshot" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="1920022743" result="Passed" start-time="2026-12-04 01:14:38Z" end-time="2026-12-04 01:14:44Z" duration="5.367432" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1002" name="TracksExactOversizedFileAndStagingCreatesRealLfsPointer" fullname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests.TracksExactOversizedFileAndStagingCreatesRealLfsPointer" methodname="TracksExactOversizedFileAndStagingCreatesRealLfsPointer" classname="Geurts.GameForge.GitLfs.Editor.Tests.GitLfsTests" runstate="Runnable" seed="654888539" result="Passed" start-time="2026-12-04 01:14:44Z" end-time="2026-12-04 01:14:48Z" duration="4.488671" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Saving results to: F:\Projects\GF167L\cur-edit.xml
+]]></output>
+                  </test-case>
+                </test-suite>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
